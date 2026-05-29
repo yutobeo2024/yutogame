@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/systems/enemy_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"corrupt_bat"
+display_key = "ENEMY_BAT"
+max_health = 22.0
+contact_damage = 9.0
+move_speed = 96.0
+ichor_drop = 5
+execute_health_ratio = 0.3
+execute_ichor_bonus = 2
+is_npc = false
+corruption_on_kill = 0.0

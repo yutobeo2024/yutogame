@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/systems/enemy_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"dummy"
+display_key = "ENEMY_DUMMY"
+max_health = 60.0
+contact_damage = 8.0
+move_speed = 0.0
+ichor_drop = 5
+execute_health_ratio = 0.2
+execute_ichor_bonus = 3
+is_npc = false
+corruption_on_kill = 0.0

@@ -1,0 +1,64 @@
+keys,en,vi
+GAME_TITLE,Crimson Veil,Màn Huyết
+HUD_ICHOR,Ichor,Tinh Huyết
+HUD_HEALTH,Health,Máu
+HUD_CORRUPTION,Tainted Blood,Huyết Nhiễm
+WEAPON_BLADE_STARTER,Worn Sabre,Mã Tấu Cũ
+WEAPON_THROWING_KNIFE,Throwing Knife,Dao Ném
+WEAPON_CROSSBOW,Hunter's Crossbow,Nỏ Thợ Săn
+SKILL_BLOOD_BURST,Blood Burst,Đòn Hắc Ám
+SKILL_BAT_FORM,Bat Form,Hóa Dơi
+SKILL_GRAPPLE,Grappling Hook,Móc Đu
+HUD_RAGE,Blood Fury,Cây Nộ
+ULT_READY,Ultimate Ready,Cực Kỹ Sẵn Sàng
+ULT_DAWN,Dawn's Wrath,Bình Minh Phẫn Nộ
+ULT_CRIMSON,Crimson Throne Descent,Ngai Huyết Giáng Lâm
+ENEMY_DUMMY,Training Dummy,Hình Nộm Tập
+ENEMY_VILLAGER,Tainted Villager,Dân Làng Nhiễm Độc
+BOSS_FIRST_TAINTED,The First Tainted,Kẻ Nhiễm Đầu Tiên
+ENEMY_BAT,Tainted Bat,Dơi Nhiễm Độc
+JOURNAL_PROGRESS,Journal,Nhật ký
+JOURNAL_LANG_1_TITLE,A Traveller's Warning,Lời Cảnh Báo Của Lữ Khách
+JOURNAL_LANG_1_BODY,"They pressed a crucifix into my hands at the pass and would not take it back. Now I see why the border folk bar their doors at dusk.","Ở con đèo, họ dúi vào tay tôi cây thánh giá và nhất quyết không nhận lại. Giờ tôi đã hiểu vì sao dân biên ải cài chặt cửa khi chiều buông."
+JOURNAL_LANG_2_TITLE,The Well Ran Red,Giếng Nước Hóa Đỏ
+JOURNAL_LANG_2_BODY,"The well water turned the colour of rust, then of blood. Those who drank deepest were the first to change. I write this while my hands are still my own.","Nước giếng chuyển màu gỉ sắt, rồi màu máu. Ai uống nhiều nhất là kẻ đổi thay trước tiên. Tôi viết những dòng này khi đôi tay vẫn còn là của mình."
+JOURNAL_LANG_3_TITLE,The First to Fall,Kẻ Gục Ngã Đầu Tiên
+JOURNAL_LANG_3_BODY,"He was our headman, the strongest of us. When the taint took him he did not scream — he smiled. Whatever wears his shape now guards the road to the castle.","Ông ấy là trưởng làng, người mạnh nhất trong chúng tôi. Khi huyết nhiễm chiếm lấy, ông không gào thét — ông mỉm cười. Thứ đang khoác hình hài ông giờ canh giữ con đường dẫn tới tòa lâu đài."
+SANCT_TITLE,Sanctuary,Thánh Địa
+SANCT_PROMPT,[E] Sanctuary,[E] Thánh Địa
+SANCT_REST,Rest (heal & save),Nghỉ (hồi máu & lưu)
+SANCT_PURIFY,Purify Tainted Blood,Thanh tẩy Huyết Nhiễm
+SANCT_UPGRADE,Strengthen Vitality,Tôi luyện Sinh Lực
+SANCT_LEAVE,Leave,Rời đi
+MENU_NEW,New Game,Chơi Mới
+MENU_CONTINUE,Continue,Tiếp Tục
+MENU_LOAD,Load Game,Tải Game
+MENU_QUIT,Quit,Thoát
+MENU_BACK,Back,Quay Lại
+MENU_SLOT,Slot,Ô Lưu
+MENU_EMPTY,Empty,Trống
+MENU_BANNER,Stage 1: Border Village · v0.1,Ải 1: Làng Biên Ải · v0.1
+MENU_HINT,[Enter] Select  [Esc] Quit,[Enter] Chọn  [Esc] Thoát
+MENU_RESUME,Resume,Chơi Tiếp
+MENU_SAVE,Save Game,Lưu Game
+MENU_SAVED,Saved to slot,Đã lưu ô
+MENU_TITLE_RETURN,Main Menu,Về Menu Chính
+PAUSE_TITLE,Paused,Tạm Dừng
+MENU_SETTINGS,Settings,Cài Đặt
+MENU_GUIDE,Controls Guide,Hướng Dẫn
+SET_VOLUME,Volume,Âm Lượng
+SET_LANGUAGE,Language,Ngôn Ngữ
+CUT_SKIP,Press any key to continue,Bấm phím bất kỳ để tiếp tục
+STAGE_CLEAR,— Stage Cleared —,— Hoàn Thành Ải —
+CUT_AI1_INTRO_1,"The border village lies silent beneath a blood-red moon.","Làng biên ải lặng câm dưới vầng trăng đỏ máu."
+CUT_AI1_INTRO_2,"Those who drank from the tainted well no longer sleep — they wait.","Những kẻ đã uống nước giếng nhiễm độc không còn ngủ — chúng chờ đợi."
+CUT_AI1_INTRO_3,"You came to end this. The road to the castle begins here.","Ngươi đến để kết thúc tất cả. Con đường tới lâu đài bắt đầu từ đây."
+CUT_AI1_OUTRO_1,"The First Tainted falls, and the village breathes its last cursed breath.","Kẻ Nhiễm Đầu Tiên gục xuống, ngôi làng trút hơi thở nguyền rủa cuối cùng."
+CUT_AI1_OUTRO_2,"Beyond the pass the Carpathians wait — and so does he.","Bên kia con đèo, dãy Carpathian đang chờ — và hắn cũng vậy."
+ZONE_HOUSE,Inside the Cottage,Trong Căn Nhà
+ZONE_STREET,Village Street,Đường Làng
+ZONE_GRAVEYARD,The Graveyard,Nghĩa Địa
+ZONE_SQUARE,Village Square,Quảng Trường Làng
+ENDING_DAWN,Dawn,Bình Minh
+ENDING_THRONE,The Crimson Throne,Ngai Huyết
+ENDING_SEVERED,The Severed Line,Huyết Mạch Đứt Đoạn

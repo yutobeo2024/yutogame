@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/systems/enemy_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"first_tainted"
+display_key = "BOSS_FIRST_TAINTED"
+max_health = 420.0
+contact_damage = 16.0
+move_speed = 70.0
+ichor_drop = 120
+execute_health_ratio = 0.0
+execute_ichor_bonus = 0
+is_npc = false
+corruption_on_kill = 0.0

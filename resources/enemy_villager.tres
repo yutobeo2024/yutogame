@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/systems/enemy_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"infected_villager"
+display_key = "ENEMY_VILLAGER"
+max_health = 45.0
+contact_damage = 12.0
+move_speed = 58.0
+ichor_drop = 8
+execute_health_ratio = 0.25
+execute_ichor_bonus = 4
+is_npc = false
+corruption_on_kill = 0.0

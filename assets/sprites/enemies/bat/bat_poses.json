@@ -1,0 +1,124 @@
+{
+	"poses": {
+		"fly": {
+			"fps": 12.0,
+			"loop": true,
+			"frames": [
+				{
+					"file": "res://assets/sprites/enemies/bat/fly_0.png",
+					"ax": 275.0,
+					"ay": 300.0,
+					"h": 600.0,
+					"w": 550.0
+				},
+				{
+					"file": "res://assets/sprites/enemies/bat/fly_1.png",
+					"ax": 343.5,
+					"ay": 159.0,
+					"h": 318.0,
+					"w": 687.0
+				},
+				{
+					"file": "res://assets/sprites/enemies/bat/fly_2.png",
+					"ax": 223.0,
+					"ay": 256.5,
+					"h": 513.0,
+					"w": 446.0
+				},
+				{
+					"file": "res://assets/sprites/enemies/bat/fly_3.png",
+					"ax": 351.5,
+					"ay": 131.5,
+					"h": 263.0,
+					"w": 703.0
+				}
+			]
+		},
+		"swoop": {
+			"fps": 10.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/enemies/bat/swoop_0.png",
+					"ax": 384.0,
+					"ay": 300.0,
+					"h": 600.0,
+					"w": 768.0
+				},
+				{
+					"file": "res://assets/sprites/enemies/bat/swoop_1.png",
+					"ax": 415.0,
+					"ay": 295.5,
+					"h": 591.0,
+					"w": 830.0
+				}
+			]
+		},
+		"hurt": {
+			"fps": 1.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/enemies/bat/hurt_0.png",
+					"ax": 454.5,
+					"ay": 300.0,
+					"h": 600.0,
+					"w": 909.0
+				}
+			]
+		},
+		"death": {
+			"fps": 6.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/enemies/bat/death_0.png",
+					"ax": 468.0,
+					"ay": 300.0,
+					"h": 600.0,
+					"w": 936.0
+				},
+				{
+					"file": "res://assets/sprites/enemies/bat/death_1.png",
+					"ax": 287.5,
+					"ay": 286.5,
+					"h": 573.0,
+					"w": 575.0
+				},
+				{
+					"file": "res://assets/sprites/enemies/bat/death_2.png",
+					"ax": 328.5,
+					"ay": 290.5,
+					"h": 581.0,
+					"w": 657.0
+				}
+			]
+		},
+		"corpse": {
+			"fps": 1.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/enemies/bat/corpse_0.png",
+					"ax": 300.0,
+					"ay": 91.0,
+					"h": 182.0,
+					"w": 600.0
+				}
+			]
+		},
+		"skeleton": {
+			"fps": 1.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/enemies/bat/skeleton_0.png",
+					"ax": 300.0,
+					"ay": 93.0,
+					"h": 186.0,
+					"w": 600.0
+				}
+			]
+		}
+	}
+}

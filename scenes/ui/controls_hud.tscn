@@ -1,0 +1,36 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/controls_hud.gd" id="1"]
+
+[node name="ControlsHUD" type="CanvasLayer"]
+script = ExtResource("1")
+layer = 4
+
+[node name="Margin" type="MarginContainer" parent="."]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = -44.0
+offset_right = -8.0
+offset_bottom = -1.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="Row" type="HBoxContainer" parent="Margin"]
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="Slots" type="HBoxContainer" parent="Margin/Row"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Mobility" type="HBoxContainer" parent="Margin/Row"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Mouse" type="HBoxContainer" parent="Margin/Row"]
+layout_mode = 2
+theme_override_constants/separation = 4

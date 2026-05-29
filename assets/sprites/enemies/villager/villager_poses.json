@@ -1,0 +1,205 @@
+{
+	"poses": {
+		"idle": {
+			"fps": 4.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/enemies/villager/idle_0.png",
+					"ax": 198.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 396.0
+				},
+				{
+					"file": "res://assets/sprites/enemies/villager/idle_1.png",
+					"ax": 204.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 409.0
+				}
+			]
+		},
+		"walk": {
+			"fps": 8.0,
+			"loop": true,
+			"frames": [
+				{
+					"file": "res://assets/sprites/enemies/villager/walk_0.png",
+					"ax": 176.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 352.0
+				},
+				{
+					"file": "res://assets/sprites/enemies/villager/walk_1.png",
+					"ax": 176.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 352.0
+				},
+				{
+					"file": "res://assets/sprites/enemies/villager/walk_2.png",
+					"ax": 176.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 353.0
+				},
+				{
+					"file": "res://assets/sprites/enemies/villager/walk_3.png",
+					"ax": 176.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 352.0
+				},
+				{
+					"file": "res://assets/sprites/enemies/villager/walk_4.png",
+					"ax": 176.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 352.0
+				},
+				{
+					"file": "res://assets/sprites/enemies/villager/walk_5.png",
+					"ax": 176.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 353.0
+				}
+			]
+		},
+		"windup": {
+			"fps": 1.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/enemies/villager/windup_0.png",
+					"ax": 170.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 341.0
+				},
+				{
+					"file": "res://assets/sprites/enemies/villager/windup_1.png",
+					"ax": 197.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 395.0
+				}
+			]
+		},
+		"strike": {
+			"fps": 12.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/enemies/villager/strike_0.png",
+					"ax": 239.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 478.0
+				},
+				{
+					"file": "res://assets/sprites/enemies/villager/strike_1.png",
+					"ax": 239.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 478.0
+				},
+				{
+					"file": "res://assets/sprites/enemies/villager/strike_2.png",
+					"ax": 239.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 478.0
+				}
+			]
+		},
+		"recover": {
+			"fps": 6.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/enemies/villager/recover_0.png",
+					"ax": 276.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 553.0
+				},
+				{
+					"file": "res://assets/sprites/enemies/villager/recover_1.png",
+					"ax": 271.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 543.0
+				}
+			]
+		},
+		"hurt": {
+			"fps": 1.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/enemies/villager/hurt_0.png",
+					"ax": 255.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 511.0
+				}
+			]
+		},
+		"death": {
+			"fps": 6.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/enemies/villager/death_0.png",
+					"ax": 230.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 460.0
+				},
+				{
+					"file": "res://assets/sprites/enemies/villager/death_1.png",
+					"ax": 230.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 461.0
+				},
+				{
+					"file": "res://assets/sprites/enemies/villager/death_2.png",
+					"ax": 230.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 461.0
+				}
+			]
+		},
+		"corpse": {
+			"fps": 1.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/enemies/villager/corpse_0.png",
+					"ax": 300.0,
+					"ay": 227.0,
+					"h": 227.0,
+					"w": 600.0
+				}
+			]
+		},
+		"skeleton": {
+			"fps": 1.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/enemies/villager/skeleton_0.png",
+					"ax": 300.0,
+					"ay": 217.0,
+					"h": 217.0,
+					"w": 600.0
+				}
+			]
+		}
+	}
+}

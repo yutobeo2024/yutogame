@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/systems/weapon_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/vfx/throwing_knife.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = &"throwing_knife"
+display_key = "WEAPON_THROWING_KNIFE"
+category = 3
+damage = 9.0
+attack_duration = 0.2
+combo_count = 1
+combo_window = 0.0
+knockback = 90.0
+hitbox_size = Vector2(26, 10)
+hitbox_offset = Vector2(0, 0)
+projectile_speed = 750.0
+projectile_lifetime = 1.0
+ranged_cooldown = 0.4
+projectile_texture = ExtResource("2")
+projectile_gravity = 100.0
+projectile_initial_y = -25.0
+projectile_display_width = 16.0
+corruption_per_hit = -1.0

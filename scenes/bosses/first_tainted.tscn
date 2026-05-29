@@ -1,0 +1,63 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://scripts/bosses/first_tainted.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/enemy_first_tainted.tres" id="2"]
+[ext_resource type="Shader" path="res://assets/outline.gdshader" id="3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/villager/idle_0_cut.png" id="4"]
+
+[sub_resource type="ShaderMaterial" id="outline_mat"]
+shader = ExtResource("3")
+shader_parameter/outline_color = Color(0.5, 0.05, 0.08, 1)
+shader_parameter/outline_width = 6.0
+shader_parameter/alpha_threshold = 0.35
+
+[sub_resource type="RectangleShape2D" id="body_shape"]
+size = Vector2(44, 90)
+
+[sub_resource type="RectangleShape2D" id="melee_shape"]
+size = Vector2(78, 72)
+
+[sub_resource type="RectangleShape2D" id="shock_shape"]
+size = Vector2(240, 30)
+
+[node name="FirstTainted" type="CharacterBody2D"]
+z_index = 11
+collision_layer = 8
+collision_mask = 1
+script = ExtResource("1")
+data = ExtResource("2")
+
+[node name="Sprite" type="Sprite2D" parent="."]
+texture_filter = 2
+position = Vector2(0, 45)
+centered = false
+scale = Vector2(0.55, 0.55)
+texture = ExtResource("4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("body_shape")
+
+[node name="MeleeBox" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 2
+monitoring = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MeleeBox"]
+shape = SubResource("melee_shape")
+disabled = true
+
+[node name="ShockBox" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 2
+monitoring = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ShockBox"]
+position = Vector2(0, 30)
+shape = SubResource("shock_shape")
+disabled = true
+
+[node name="TelegraphMarker" type="Polygon2D" parent="."]
+visible = false
+position = Vector2(46, -18)
+color = Color(1, 0.35, 0.2, 0.6)
+polygon = PackedVector2Array(-38, -34, 40, -10, 40, 12, -38, 36)

@@ -1,0 +1,54 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemies/villager.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/enemy_villager.tres" id="2"]
+[ext_resource type="Shader" path="res://assets/outline.gdshader" id="3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/villager/walk_0_cut.png" id="4"]
+
+[sub_resource type="ShaderMaterial" id="outline_mat"]
+shader = ExtResource("3")
+shader_parameter/outline_color = Color(0.95, 0.8, 0.78, 1)
+shader_parameter/outline_width = 5.0
+shader_parameter/alpha_threshold = 0.35
+
+[sub_resource type="RectangleShape2D" id="body_shape"]
+size = Vector2(20, 36)
+
+[sub_resource type="RectangleShape2D" id="atk_shape"]
+size = Vector2(26, 30)
+
+[node name="Villager" type="CharacterBody2D"]
+z_index = 10
+collision_layer = 8
+collision_mask = 1
+script = ExtResource("1")
+data = ExtResource("2")
+
+[node name="Sprite" type="Sprite2D" parent="."]
+texture_filter = 2
+position = Vector2(0, 18)
+centered = false
+scale = Vector2(0.44, 0.44)
+texture = ExtResource("4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("body_shape")
+
+[node name="AttackBox" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 2
+monitoring = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AttackBox"]
+shape = SubResource("atk_shape")
+disabled = true
+
+[node name="HealthBar" type="ProgressBar" parent="."]
+visible = false
+offset_left = -16.0
+offset_top = -36.0
+offset_right = 16.0
+offset_bottom = -32.0
+max_value = 45.0
+value = 45.0
+show_percentage = false

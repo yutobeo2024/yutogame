@@ -1,0 +1,94 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/systems/sanctuary.gd" id="1"]
+
+[sub_resource type="RectangleShape2D" id="area_shape"]
+size = Vector2(76, 96)
+
+[node name="Sanctuary" type="Node2D"]
+script = ExtResource("1")
+
+[node name="Sprite" type="Sprite2D" parent="."]
+texture_filter = 2
+centered = false
+
+[node name="Area" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area"]
+position = Vector2(0, -46)
+shape = SubResource("area_shape")
+
+[node name="Prompt" type="Label" parent="."]
+offset_left = -64.0
+offset_top = -132.0
+offset_right = 64.0
+offset_bottom = -114.0
+text = "[E]"
+horizontal_alignment = 1
+
+[node name="Menu" type="CanvasLayer" parent="."]
+process_mode = 3
+visible = false
+layer = 10
+
+[node name="Dim" type="ColorRect" parent="Menu"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.55)
+
+[node name="Panel" type="Panel" parent="Menu"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -150.0
+offset_top = -104.0
+offset_right = 150.0
+offset_bottom = 104.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="Menu/Panel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 14.0
+offset_top = 12.0
+offset_right = -14.0
+offset_bottom = -12.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 6
+
+[node name="Title" type="Label" parent="Menu/Panel/VBox"]
+layout_mode = 2
+text = "Sanctuary"
+horizontal_alignment = 1
+
+[node name="Info" type="Label" parent="Menu/Panel/VBox"]
+layout_mode = 2
+modulate = Color(0.85, 0.8, 0.65, 1)
+text = "Ichor: 0"
+horizontal_alignment = 1
+
+[node name="Rest" type="Button" parent="Menu/Panel/VBox"]
+layout_mode = 2
+text = "Rest"
+
+[node name="Purify" type="Button" parent="Menu/Panel/VBox"]
+layout_mode = 2
+text = "Purify"
+
+[node name="Upgrade" type="Button" parent="Menu/Panel/VBox"]
+layout_mode = 2
+text = "Upgrade"
+
+[node name="Leave" type="Button" parent="Menu/Panel/VBox"]
+layout_mode = 2
+text = "Leave"

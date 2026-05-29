@@ -1,0 +1,21 @@
+# Godot 4 — generated / cache
+.godot/
+.import/
+export.cfg
+export_presets.cfg
+*.translation
+
+# Mono / C# (nếu sau này dùng)
+.mono/
+data_*/
+
+# Build outputs
+builds/
+*.exe
+*.pck
+*.zip
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

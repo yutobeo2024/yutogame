@@ -1,0 +1,737 @@
+{
+	"poses": {
+		"idle": {
+			"fps": 6.0,
+			"loop": true,
+			"frames": [
+				{
+					"file": "res://assets/sprites/player/idle_0.png",
+					"ax": 127.3,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 257.0
+				},
+				{
+					"file": "res://assets/sprites/player/idle_1.png",
+					"ax": 124.1,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 253.0
+				},
+				{
+					"file": "res://assets/sprites/player/idle_2.png",
+					"ax": 122.4,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 245.0
+				},
+				{
+					"file": "res://assets/sprites/player/idle_3.png",
+					"ax": 125.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 250.0
+				}
+			]
+		},
+		"run": {
+			"fps": 16.0,
+			"loop": true,
+			"frames": [
+				{
+					"file": "res://assets/sprites/player/run_0.png",
+					"ax": 379.9,
+					"ay": 968.0,
+					"h": 968.0,
+					"w": 746.0
+				},
+				{
+					"file": "res://assets/sprites/player/run_1.png",
+					"ax": 361.4,
+					"ay": 1029.0,
+					"h": 1029.0,
+					"w": 796.0
+				},
+				{
+					"file": "res://assets/sprites/player/run_2.png",
+					"ax": 429.1,
+					"ay": 1140.0,
+					"h": 1140.0,
+					"w": 939.0
+				},
+				{
+					"file": "res://assets/sprites/player/run_3.png",
+					"ax": 158.3,
+					"ay": 1101.0,
+					"h": 1101.0,
+					"w": 1002.0
+				},
+				{
+					"file": "res://assets/sprites/player/run_4.png",
+					"ax": 219.7,
+					"ay": 1131.0,
+					"h": 1131.0,
+					"w": 992.0
+				},
+				{
+					"file": "res://assets/sprites/player/run_5.png",
+					"ax": 422.8,
+					"ay": 1056.0,
+					"h": 1056.0,
+					"w": 851.0
+				},
+				{
+					"file": "res://assets/sprites/player/run_6.png",
+					"ax": 367.9,
+					"ay": 970.0,
+					"h": 970.0,
+					"w": 778.0
+				},
+				{
+					"file": "res://assets/sprites/player/run_7.png",
+					"ax": 342.0,
+					"ay": 1014.0,
+					"h": 1014.0,
+					"w": 835.0
+				},
+				{
+					"file": "res://assets/sprites/player/run_8.png",
+					"ax": 441.7,
+					"ay": 1204.0,
+					"h": 1204.0,
+					"w": 974.0
+				},
+				{
+					"file": "res://assets/sprites/player/run_9.png",
+					"ax": 152.4,
+					"ay": 1085.0,
+					"h": 1085.0,
+					"w": 978.0
+				},
+				{
+					"file": "res://assets/sprites/player/run_10.png",
+					"ax": 386.8,
+					"ay": 999.0,
+					"h": 999.0,
+					"w": 776.0
+				},
+				{
+					"file": "res://assets/sprites/player/run_11.png",
+					"ax": 359.0,
+					"ay": 948.0,
+					"h": 948.0,
+					"w": 760.0
+				}
+			]
+		},
+		"attack1": {
+			"fps": 14.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/player/attack_0.png",
+					"ax": 322.6,
+					"ay": 987.0,
+					"h": 987.0,
+					"w": 732.0
+				},
+				{
+					"file": "res://assets/sprites/player/attack_1.png",
+					"ax": 617.2,
+					"ay": 894.0,
+					"h": 894.0,
+					"w": 1147.0
+				}
+			]
+		},
+		"attack2": {
+			"fps": 14.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/player/attack_2.png",
+					"ax": 376.3,
+					"ay": 1015.0,
+					"h": 1015.0,
+					"w": 862.0
+				},
+				{
+					"file": "res://assets/sprites/player/attack_3.png",
+					"ax": 1114.3,
+					"ay": 939.0,
+					"h": 939.0,
+					"w": 1932.0
+				}
+			]
+		},
+		"attack3": {
+			"fps": 14.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/player/attack_4.png",
+					"ax": 495.0,
+					"ay": 907.0,
+					"h": 907.0,
+					"w": 1048.0
+				},
+				{
+					"file": "res://assets/sprites/player/attack_5.png",
+					"ax": 1290.6,
+					"ay": 922.0,
+					"h": 922.0,
+					"w": 2143.0
+				}
+			]
+		},
+		"heavy1": {
+			"fps": 8.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/player/heavy_0.png",
+					"ax": 444.0,
+					"ay": 1199.0,
+					"h": 1199.0,
+					"w": 810.0
+				},
+				{
+					"file": "res://assets/sprites/player/heavy_1.png",
+					"ax": 608.4,
+					"ay": 867.0,
+					"h": 867.0,
+					"w": 1243.0
+				},
+				{
+					"file": "res://assets/sprites/player/heavy_2.png",
+					"ax": 412.0,
+					"ay": 881.0,
+					"h": 881.0,
+					"w": 1126.0
+				}
+			]
+		},
+		"heavy2": {
+			"fps": 8.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/player/heavy_3.png",
+					"ax": 411.3,
+					"ay": 1010.0,
+					"h": 1010.0,
+					"w": 988.0
+				},
+				{
+					"file": "res://assets/sprites/player/heavy_4.png",
+					"ax": 959.4,
+					"ay": 892.0,
+					"h": 892.0,
+					"w": 1742.0
+				}
+			]
+		},
+		"heavy3": {
+			"fps": 8.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/player/heavy_5.png",
+					"ax": 547.0,
+					"ay": 753.0,
+					"h": 753.0,
+					"w": 1356.0
+				},
+				{
+					"file": "res://assets/sprites/player/heavy_6.png",
+					"ax": 769.4,
+					"ay": 742.0,
+					"h": 742.0,
+					"w": 1719.0
+				}
+			]
+		},
+		"dash_light": {
+			"fps": 10.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/player/dash_light_0.png",
+					"ax": 638.7,
+					"ay": 896.0,
+					"h": 896.0,
+					"w": 1378.0
+				},
+				{
+					"file": "res://assets/sprites/player/dash_light_1.png",
+					"ax": 510.5,
+					"ay": 836.0,
+					"h": 836.0,
+					"w": 1454.0
+				}
+			]
+		},
+		"dash_heavy": {
+			"fps": 6.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/player/dash_heavy_0.png",
+					"ax": 984.8,
+					"ay": 753.0,
+					"h": 753.0,
+					"w": 1773.0
+				},
+				{
+					"file": "res://assets/sprites/player/dash_heavy_1.png",
+					"ax": 1401.1,
+					"ay": 834.0,
+					"h": 834.0,
+					"w": 1969.0
+				}
+			]
+		},
+		"jump": {
+			"fps": 10.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/player/jump_0.png",
+					"ax": 604.9,
+					"ay": 827.0,
+					"h": 827.0,
+					"w": 1018.0
+				},
+				{
+					"file": "res://assets/sprites/player/jump_1.png",
+					"ax": 246.5,
+					"ay": 966.0,
+					"h": 966.0,
+					"w": 686.0
+				}
+			]
+		},
+		"fall": {
+			"fps": 1.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/player/jump_2.png",
+					"ax": 976.7,
+					"ay": 1728.0,
+					"h": 1728.0,
+					"w": 1143.0
+				}
+			]
+		},
+		"land": {
+			"fps": 1.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/player/jump_3.png",
+					"ax": 833.3,
+					"ay": 702.0,
+					"h": 702.0,
+					"w": 1398.0
+				}
+			]
+		},
+		"wallslide": {
+			"fps": 1.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/player/wallslide_0.png",
+					"ax": 412.2,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 610.0
+				}
+			]
+		},
+		"dash": {
+			"fps": 12.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/player/dash_0.png",
+					"ax": 706.6,
+					"ay": 793.0,
+					"h": 793.0,
+					"w": 1326.0
+				}
+			]
+		},
+		"roll": {
+			"fps": 14.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/player/roll_0.png",
+					"ax": 419.2,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 794.0
+				},
+				{
+					"file": "res://assets/sprites/player/roll_1.png",
+					"ax": 320.9,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 615.0
+				},
+				{
+					"file": "res://assets/sprites/player/roll_2.png",
+					"ax": 539.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 858.0
+				},
+				{
+					"file": "res://assets/sprites/player/roll_3.png",
+					"ax": 411.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 796.0
+				}
+			]
+		},
+		"block": {
+			"fps": 12.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/player/parry_0.png",
+					"ax": 211.6,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 490.0
+				},
+				{
+					"file": "res://assets/sprites/player/parry_1.png",
+					"ax": 209.9,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 458.0
+				},
+				{
+					"file": "res://assets/sprites/player/parry_2.png",
+					"ax": 322.8,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 566.0
+				}
+			]
+		},
+		"hurt": {
+			"fps": 1.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/player/hd_0.png",
+					"ax": 419.6,
+					"ay": 800.0,
+					"h": 800.0,
+					"w": 731.0
+				}
+			]
+		},
+		"death": {
+			"fps": 6.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/player/hd_1.png",
+					"ax": 516.0,
+					"ay": 871.0,
+					"h": 871.0,
+					"w": 894.0
+				},
+				{
+					"file": "res://assets/sprites/player/hd_2.png",
+					"ax": 957.3,
+					"ay": 722.0,
+					"h": 722.0,
+					"w": 1691.0
+				},
+				{
+					"file": "res://assets/sprites/player/hd_3.png",
+					"ax": 1439.3,
+					"ay": 609.0,
+					"h": 609.0,
+					"w": 2715.0
+				}
+			]
+		},
+		"throw": {
+			"fps": 11.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/player/throw_0.png",
+					"ax": 515.4,
+					"ay": 1001.0,
+					"h": 1001.0,
+					"w": 1283.0
+				},
+				{
+					"file": "res://assets/sprites/player/throw_1.png",
+					"ax": 594.4,
+					"ay": 901.0,
+					"h": 901.0,
+					"w": 1201.0
+				}
+			]
+		},
+		"throw_combo": {
+			"fps": 10.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/player/throw_combo_0.png",
+					"ax": 897.6,
+					"ay": 854.0,
+					"h": 854.0,
+					"w": 1619.0
+				},
+				{
+					"file": "res://assets/sprites/player/throw_combo_1.png",
+					"ax": 761.8,
+					"ay": 853.0,
+					"h": 853.0,
+					"w": 1413.0
+				},
+				{
+					"file": "res://assets/sprites/player/throw_combo_2.png",
+					"ax": 483.4,
+					"ay": 719.0,
+					"h": 719.0,
+					"w": 1043.0
+				}
+			]
+		},
+		"throw_combo2": {
+			"fps": 10.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/player/throw_combo2_0.png",
+					"ax": 362.2,
+					"ay": 847.0,
+					"h": 847.0,
+					"w": 1031.0
+				},
+				{
+					"file": "res://assets/sprites/player/throw_combo2_1.png",
+					"ax": 352.7,
+					"ay": 831.0,
+					"h": 831.0,
+					"w": 881.0
+				},
+				{
+					"file": "res://assets/sprites/player/throw_combo2_2.png",
+					"ax": 635.6,
+					"ay": 830.0,
+					"h": 830.0,
+					"w": 1236.0
+				}
+			]
+		},
+		"crossbow": {
+			"fps": 10.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/player/crossbow_0.png",
+					"ax": 285.4,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 536.0
+				},
+				{
+					"file": "res://assets/sprites/player/crossbow_1.png",
+					"ax": 206.3,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 542.0
+				}
+			]
+		},
+		"burst": {
+			"fps": 8.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/player/burst_0.png",
+					"ax": 181.6,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 384.0
+				},
+				{
+					"file": "res://assets/sprites/player/burst_1.png",
+					"ax": 226.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 530.0
+				},
+				{
+					"file": "res://assets/sprites/player/burst_2.png",
+					"ax": 165.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 445.0
+				}
+			]
+		},
+		"batform": {
+			"fps": 7.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/player/batform_0.png",
+					"ax": 260.9,
+					"ay": 515.0,
+					"h": 515.0,
+					"w": 562.0
+				},
+				{
+					"file": "res://assets/sprites/player/batform_1.png",
+					"ax": 445.6,
+					"ay": 572.0,
+					"h": 572.0,
+					"w": 841.0
+				},
+				{
+					"file": "res://assets/sprites/player/batform_2.png",
+					"ax": 302.9,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 601.0
+				}
+			]
+		},
+		"grapple_t": {
+			"fps": 10.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/player/grapple_t_0.png",
+					"ax": 378.5,
+					"ay": 759.0,
+					"h": 759.0,
+					"w": 747.0
+				},
+				{
+					"file": "res://assets/sprites/player/grapple_t_1.png",
+					"ax": 559.1,
+					"ay": 1199.0,
+					"h": 1199.0,
+					"w": 1571.0
+				}
+			]
+		},
+		"glide": {
+			"fps": 7.0,
+			"loop": true,
+			"frames": [
+				{
+					"file": "res://assets/sprites/player/glide_0.png",
+					"ax": 685.4,
+					"ay": 1115.0,
+					"h": 1115.0,
+					"w": 1766.0
+				},
+				{
+					"file": "res://assets/sprites/player/glide_1.png",
+					"ax": 682.0,
+					"ay": 970.0,
+					"h": 970.0,
+					"w": 2086.0
+				},
+				{
+					"file": "res://assets/sprites/player/glide_2.png",
+					"ax": 648.9,
+					"ay": 914.0,
+					"h": 914.0,
+					"w": 2012.0
+				}
+			]
+		},
+		"lifesteal": {
+			"fps": 8.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/player/lifesteal_0.png",
+					"ax": 375.8,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 666.0
+				},
+				{
+					"file": "res://assets/sprites/player/lifesteal_1.png",
+					"ax": 386.9,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 697.0
+				}
+			]
+		},
+		"ult_dawn": {
+			"fps": 6.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/player/ult_dawn_0.png",
+					"ax": 133.3,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 265.0
+				},
+				{
+					"file": "res://assets/sprites/player/ult_dawn_1.png",
+					"ax": 378.3,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 863.0
+				},
+				{
+					"file": "res://assets/sprites/player/ult_dawn_2.png",
+					"ax": 216.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 502.0
+				}
+			]
+		},
+		"ult_crimson": {
+			"fps": 6.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/player/ult_crimson_0.png",
+					"ax": 175.6,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 432.0
+				},
+				{
+					"file": "res://assets/sprites/player/ult_crimson_1.png",
+					"ax": 217.4,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 433.0
+				},
+				{
+					"file": "res://assets/sprites/player/ult_crimson_2.png",
+					"ax": 194.8,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 433.0
+				}
+			]
+		}
+	}
+}

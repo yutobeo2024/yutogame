@@ -1,0 +1,287 @@
+{
+	"poses": {
+		"dormant": {
+			"fps": 2.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/bosses/first_tainted/dormant_0.png",
+					"ax": 214.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 429.0
+				},
+				{
+					"file": "res://assets/sprites/bosses/first_tainted/dormant_1.png",
+					"ax": 216.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 433.0
+				}
+			]
+		},
+		"rise": {
+			"fps": 3.5,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/bosses/first_tainted/rise_0.png",
+					"ax": 161.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 323.0
+				},
+				{
+					"file": "res://assets/sprites/bosses/first_tainted/rise_1.png",
+					"ax": 171.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 342.0
+				},
+				{
+					"file": "res://assets/sprites/bosses/first_tainted/rise_2.png",
+					"ax": 179.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 358.0
+				},
+				{
+					"file": "res://assets/sprites/bosses/first_tainted/rise_3.png",
+					"ax": 192.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 384.0
+				}
+			]
+		},
+		"enrage": {
+			"fps": 4.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/bosses/first_tainted/enrage_0.png",
+					"ax": 250.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 501.0
+				},
+				{
+					"file": "res://assets/sprites/bosses/first_tainted/enrage_1.png",
+					"ax": 270.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 541.0
+				}
+			]
+		},
+		"roar": {
+			"fps": 4.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/bosses/first_tainted/roar_0.png",
+					"ax": 257.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 514.0
+				},
+				{
+					"file": "res://assets/sprites/bosses/first_tainted/roar_1.png",
+					"ax": 254.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 509.0
+				}
+			]
+		},
+		"idle": {
+			"fps": 3.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/bosses/first_tainted/idle_0.png",
+					"ax": 200.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 401.0
+				},
+				{
+					"file": "res://assets/sprites/bosses/first_tainted/idle_1.png",
+					"ax": 194.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 388.0
+				}
+			]
+		},
+		"walk": {
+			"fps": 7.0,
+			"loop": true,
+			"frames": [
+				{
+					"file": "res://assets/sprites/bosses/first_tainted/walk_0.png",
+					"ax": 189.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 379.0
+				},
+				{
+					"file": "res://assets/sprites/bosses/first_tainted/walk_1.png",
+					"ax": 191.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 382.0
+				},
+				{
+					"file": "res://assets/sprites/bosses/first_tainted/walk_2.png",
+					"ax": 192.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 385.0
+				},
+				{
+					"file": "res://assets/sprites/bosses/first_tainted/walk_3.png",
+					"ax": 186.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 372.0
+				}
+			]
+		},
+		"windup": {
+			"fps": 1.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/bosses/first_tainted/windup_0.png",
+					"ax": 219.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 438.0
+				},
+				{
+					"file": "res://assets/sprites/bosses/first_tainted/windup_1.png",
+					"ax": 165.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 330.0
+				}
+			]
+		},
+		"slam": {
+			"fps": 12.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/bosses/first_tainted/slam_0.png",
+					"ax": 255.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 510.0
+				},
+				{
+					"file": "res://assets/sprites/bosses/first_tainted/slam_1.png",
+					"ax": 255.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 510.0
+				},
+				{
+					"file": "res://assets/sprites/bosses/first_tainted/slam_2.png",
+					"ax": 255.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 511.0
+				}
+			]
+		},
+		"lunge": {
+			"fps": 10.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/bosses/first_tainted/lunge_0.png",
+					"ax": 402.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 805.0
+				},
+				{
+					"file": "res://assets/sprites/bosses/first_tainted/lunge_1.png",
+					"ax": 403.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 806.0
+				},
+				{
+					"file": "res://assets/sprites/bosses/first_tainted/lunge_2.png",
+					"ax": 403.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 806.0
+				}
+			]
+		},
+		"pound": {
+			"fps": 10.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/bosses/first_tainted/pound_0.png",
+					"ax": 207.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 414.0
+				},
+				{
+					"file": "res://assets/sprites/bosses/first_tainted/pound_1.png",
+					"ax": 207.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 414.0
+				},
+				{
+					"file": "res://assets/sprites/bosses/first_tainted/pound_2.png",
+					"ax": 207.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 414.0
+				},
+				{
+					"file": "res://assets/sprites/bosses/first_tainted/pound_3.png",
+					"ax": 207.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 415.0
+				}
+			]
+		},
+		"death": {
+			"fps": 6.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/bosses/first_tainted/death_0.png",
+					"ax": 241.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 483.0
+				},
+				{
+					"file": "res://assets/sprites/bosses/first_tainted/death_1.png",
+					"ax": 272.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 544.0
+				},
+				{
+					"file": "res://assets/sprites/bosses/first_tainted/death_2.png",
+					"ax": 267.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 535.0
+				}
+			]
+		}
+	}
+}

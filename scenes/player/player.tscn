@@ -1,0 +1,77 @@
+[gd_scene load_steps=10 format=3]
+
+[ext_resource type="Script" path="res://scripts/player/player.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/weapon_blade_starter.tres" id="3"]
+[ext_resource type="Resource" path="res://resources/weapon_blade_starter_heavy.tres" id="8"]
+[ext_resource type="Resource" path="res://resources/weapon_throwing_knife.tres" id="6"]
+[ext_resource type="Resource" path="res://resources/weapon_crossbow.tres" id="7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/player/idle_cut.png" id="4"]
+[ext_resource type="Shader" path="res://assets/outline.gdshader" id="5"]
+
+[sub_resource type="ShaderMaterial" id="outline_mat"]
+shader = ExtResource("5")
+shader_parameter/outline_color = Color(0.96, 0.92, 0.85, 1)
+shader_parameter/outline_width = 5.0
+shader_parameter/alpha_threshold = 0.35
+
+[sub_resource type="RectangleShape2D" id="body_shape"]
+size = Vector2(20, 30)
+
+[sub_resource type="RectangleShape2D" id="hit_shape"]
+size = Vector2(28, 22)
+
+[node name="Player" type="CharacterBody2D"]
+z_index = 12
+collision_layer = 2
+collision_mask = 1
+script = ExtResource("1")
+weapon = ExtResource("3")
+heavy_weapon = ExtResource("8")
+ranged_weapon = ExtResource("6")
+ranged_weapon_2 = ExtResource("7")
+
+[node name="Visual" type="Node2D" parent="."]
+
+[node name="Sprite" type="Sprite2D" parent="Visual"]
+texture_filter = 2
+position = Vector2(0, 15)
+centered = false
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("4")
+
+[node name="Guard" type="Polygon2D" parent="Visual"]
+visible = false
+modulate = Color(1, 1, 1, 0)
+position = Vector2(14, -1)
+color = Color(0.55, 0.85, 1, 0.7)
+polygon = PackedVector2Array(2, -16, 9, -11, 11, 0, 9, 11, 2, 16, 6, 0)
+
+[node name="NameTag" type="Label" parent="."]
+offset_left = -60.0
+offset_top = -56.0
+offset_right = 60.0
+offset_bottom = -38.0
+theme_override_colors/font_color = Color(0.96, 0.86, 0.7, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 13
+text = "YUTO"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("body_shape")
+
+[node name="AttackHitbox" type="Area2D" parent="."]
+visible = false
+collision_layer = 0
+collision_mask = 8
+monitoring = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AttackHitbox"]
+shape = SubResource("hit_shape")
+disabled = true
+
+[node name="Swing" type="Polygon2D" parent="AttackHitbox"]
+color = Color(1, 0.92, 0.55, 0.45)
+polygon = PackedVector2Array(-14, -11, 14, -11, 14, 11, -14, 11)

@@ -1,0 +1,133 @@
+[gd_scene load_steps=12 format=3]
+
+[ext_resource type="Script" path="res://scripts/levels/test_arena.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/player/player.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/enemies/dummy.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://scenes/enemies/villager.tscn" id="5"]
+
+[sub_resource type="RectangleShape2D" id="ground_shape"]
+size = Vector2(640, 40)
+
+[sub_resource type="RectangleShape2D" id="platA_shape"]
+size = Vector2(96, 12)
+
+[sub_resource type="RectangleShape2D" id="platB_shape"]
+size = Vector2(96, 12)
+
+[sub_resource type="RectangleShape2D" id="wall_shape"]
+size = Vector2(24, 240)
+
+[sub_resource type="RectangleShape2D" id="hazard_shape"]
+size = Vector2(80, 16)
+
+[sub_resource type="RectangleShape2D" id="checkpoint_shape"]
+size = Vector2(28, 48)
+
+[node name="TestArena" type="Node2D"]
+script = ExtResource("1")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(320, 180)
+
+[node name="Ground" type="StaticBody2D" parent="."]
+position = Vector2(320, 320)
+
+[node name="Poly" type="Polygon2D" parent="Ground"]
+color = Color(0.16, 0.14, 0.18, 1)
+polygon = PackedVector2Array(-320, -20, 320, -20, 320, 20, -320, 20)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground"]
+shape = SubResource("ground_shape")
+
+[node name="PlatformA" type="StaticBody2D" parent="."]
+position = Vector2(300, 250)
+
+[node name="Poly" type="Polygon2D" parent="PlatformA"]
+color = Color(0.2, 0.17, 0.22, 1)
+polygon = PackedVector2Array(-48, -6, 48, -6, 48, 6, -48, 6)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PlatformA"]
+shape = SubResource("platA_shape")
+
+[node name="PlatformB" type="StaticBody2D" parent="."]
+position = Vector2(470, 200)
+
+[node name="Poly" type="Polygon2D" parent="PlatformB"]
+color = Color(0.2, 0.17, 0.22, 1)
+polygon = PackedVector2Array(-48, -6, 48, -6, 48, 6, -48, 6)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PlatformB"]
+shape = SubResource("platB_shape")
+
+[node name="LeftWall" type="StaticBody2D" parent="."]
+position = Vector2(12, 200)
+
+[node name="Poly" type="Polygon2D" parent="LeftWall"]
+color = Color(0.14, 0.12, 0.16, 1)
+polygon = PackedVector2Array(-12, -120, 12, -120, 12, 120, -12, 120)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LeftWall"]
+shape = SubResource("wall_shape")
+
+[node name="RightWall" type="StaticBody2D" parent="."]
+position = Vector2(628, 200)
+
+[node name="Poly" type="Polygon2D" parent="RightWall"]
+color = Color(0.14, 0.12, 0.16, 1)
+polygon = PackedVector2Array(-12, -120, 12, -120, 12, 120, -12, 120)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RightWall"]
+shape = SubResource("wall_shape")
+
+[node name="Hazard" type="Area2D" parent="."]
+position = Vector2(200, 292)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Poly" type="Polygon2D" parent="Hazard"]
+color = Color(0.7, 0.12, 0.15, 1)
+polygon = PackedVector2Array(-40, -8, 40, -8, 40, 8, -40, 8)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hazard"]
+shape = SubResource("hazard_shape")
+
+[node name="Checkpoint" type="Area2D" parent="."]
+position = Vector2(96, 276)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Poly" type="Polygon2D" parent="Checkpoint"]
+color = Color(0.3, 0.55, 0.7, 0.7)
+polygon = PackedVector2Array(-14, -24, 14, -24, 14, 24, -14, 24)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Checkpoint"]
+shape = SubResource("checkpoint_shape")
+
+[node name="Player" parent="." instance=ExtResource("2")]
+position = Vector2(120, 270)
+
+[node name="Dummy" parent="." instance=ExtResource("3")]
+position = Vector2(380, 280)
+
+[node name="Dummy2" parent="." instance=ExtResource("3")]
+position = Vector2(470, 180)
+
+[node name="Villager1" parent="." instance=ExtResource("5")]
+position = Vector2(430, 282)
+
+[node name="Villager2" parent="." instance=ExtResource("5")]
+position = Vector2(540, 282)
+
+[node name="HUD" parent="." instance=ExtResource("4")]
+
+[node name="Hint" type="Label" parent="."]
+offset_left = 200.0
+offset_top = 12.0
+offset_right = 640.0
+offset_bottom = 60.0
+text = "A/D di chuyển · Space nhảy (2 tầng) · J đánh · L lướt máu · K lăn né · F hút sinh lực"
+theme_override_colors/font_color = Color(0.7, 0.7, 0.75, 1)
+
+[connection signal="body_entered" from="Hazard" to="." method="_on_hazard_body_entered"]
+[connection signal="body_entered" from="Checkpoint" to="." method="_on_checkpoint_body_entered"]
