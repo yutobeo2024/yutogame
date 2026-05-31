@@ -11,6 +11,8 @@ class_name Sanctuary
 const TEX := "res://assets/sprites/environment/sanctuary_cut.png"
 const TARGET_H := 110.0
 
+## Art riêng theo ải (Ải 2 dùng tháp canh tuyết). Default = Ải 1.
+@export var sprite_tex_path: String = TEX
 @export var sanctuary_id: StringName = &"sanctuary_lang"
 @export var purify_cost: int = 30
 @export var purify_amount: float = 25.0
@@ -46,7 +48,7 @@ func _ready() -> void:
 	btn_leave.pressed.connect(_close)
 
 func _setup_sprite() -> void:
-	var tex := load(TEX) as Texture2D
+	var tex := load(sprite_tex_path) as Texture2D
 	if tex == null:
 		return
 	var scl := TARGET_H / tex.get_height()

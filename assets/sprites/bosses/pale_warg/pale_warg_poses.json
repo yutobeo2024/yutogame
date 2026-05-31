@@ -1,0 +1,189 @@
+{
+	"poses": {
+		"dormant": {
+			"fps": 2.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/bosses/pale_warg/dormant_0.png",
+					"ax": 422.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 845.0
+				}
+			]
+		},
+		"rise": {
+			"fps": 3.5,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/bosses/pale_warg/rise_0.png",
+					"ax": 539.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 1079.0
+				}
+			]
+		},
+		"idle": {
+			"fps": 3.0,
+			"loop": true,
+			"frames": [
+				{
+					"file": "res://assets/sprites/bosses/pale_warg/idle_0.png",
+					"ax": 571.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 1143.0
+				},
+				{
+					"file": "res://assets/sprites/bosses/pale_warg/idle_1.png",
+					"ax": 592.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 1184.0
+				},
+				{
+					"file": "res://assets/sprites/bosses/pale_warg/idle_2.png",
+					"ax": 583.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 1166.0
+				}
+			]
+		},
+		"walk": {
+			"fps": 8.0,
+			"loop": true,
+			"frames": [
+				{
+					"file": "res://assets/sprites/bosses/pale_warg/walk_0.png",
+					"ax": 544.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 1088.0
+				},
+				{
+					"file": "res://assets/sprites/bosses/pale_warg/walk_1.png",
+					"ax": 703.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 1406.0
+				},
+				{
+					"file": "res://assets/sprites/bosses/pale_warg/walk_2.png",
+					"ax": 559.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 1119.0
+				},
+				{
+					"file": "res://assets/sprites/bosses/pale_warg/walk_3.png",
+					"ax": 583.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 1166.0
+				}
+			]
+		},
+		"windup": {
+			"fps": 6.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/bosses/pale_warg/windup_0.png",
+					"ax": 532.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 1064.0
+				},
+				{
+					"file": "res://assets/sprites/bosses/pale_warg/windup_1.png",
+					"ax": 583.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 1167.0
+				}
+			]
+		},
+		"roar": {
+			"fps": 4.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/bosses/pale_warg/roar_0.png",
+					"ax": 467.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 934.0
+				}
+			]
+		},
+		"lunge": {
+			"fps": 10.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/bosses/pale_warg/lunge_0.png",
+					"ax": 607.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 1214.0
+				}
+			]
+		},
+		"slam": {
+			"fps": 12.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/bosses/pale_warg/slam_0.png",
+					"ax": 607.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 1214.0
+				}
+			]
+		},
+		"pound": {
+			"fps": 10.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/bosses/pale_warg/pound_0.png",
+					"ax": 417.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 834.0
+				}
+			]
+		},
+		"enrage": {
+			"fps": 4.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/bosses/pale_warg/enrage_0.png",
+					"ax": 583.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 1166.0
+				}
+			]
+		},
+		"death": {
+			"fps": 6.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/bosses/pale_warg/death_0.png",
+					"ax": 682.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 1364.0
+				}
+			]
+		}
+	}
+}

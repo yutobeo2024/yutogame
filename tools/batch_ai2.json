@@ -1,0 +1,235 @@
+[
+  {
+    "_tier": "1 — Backgrounds (4 zone screens)",
+    "path": "assets/concept/environment/env_bg_treeline.png",
+    "aspect": "16:9",
+    "prompt": "A 16:9 widescreen painterly matte-painting background for a 2D side-scroller, Gothic-horror dark fantasy set in a late-Victorian 1897 Carpathian winter inspired by Bram Stoker's Dracula. SCENE: the edge of a snow-covered pine forest (treeline) at night, first snowfall. A blood-red full moon filters through bare and frosted pine branches. In the mid-foreground at the roadside, an OVERTURNED, half-burned missionary horse-wagon smolders, faint warm embers dying, a smeared trail of blood dragging off into the dark trees. Cold palette: frost-white, pale ice-blue, slate-grey, deep midnight blue; crimson blood-red is the ONLY warm accent (moon, embers, blood). Layered depth: dark pine silhouettes far back, snowdrifts and a worn path in front. Oppressive, lonely, beautiful. Painterly digital brushwork, dramatic moonlight, volumetric snow-mist, subtle film grain. NO text, NO logo, NO watermark, NO UI, NO characters, NO frame border. NOT pixel art, NOT photoreal, NOT Castlevania, NOT a movie still."
+  },
+  {
+    "_tier": "1 — Backgrounds",
+    "path": "assets/concept/environment/env_bg_pass.png",
+    "aspect": "16:9",
+    "prompt": "A 16:9 widescreen painterly matte-painting background for a 2D side-scroller, Gothic-horror dark fantasy, late-Victorian 1897 Carpathian winter inspired by Bram Stoker's Dracula. SCENE: a steep mountain PASS clinging to a sheer cliff face during a blizzard, strong vertical climb feel. Rocky and ice-crusted ledges step upward along the rock wall on the right; a deep dizzying CHASM drops away on the left into white blizzard haze. Wind-driven snow streaks across the frame, partial whiteout. A blood-red moon glows dimly behind the storm. Cold palette: frost-white, pale ice-blue, slate-grey, deep midnight blue; crimson blood-red is the ONLY warm accent. Harsh, exposed, survival mood. Painterly brushwork, volumetric blizzard, subtle film grain. NO text, NO logo, NO watermark, NO UI, NO characters, NO frame border. NOT pixel art, NOT photoreal, NOT Castlevania."
+  },
+  {
+    "_tier": "1 — Backgrounds",
+    "path": "assets/concept/environment/env_bg_camp.png",
+    "aspect": "16:9",
+    "prompt": "A 16:9 widescreen painterly matte-painting background for a 2D side-scroller, Gothic-horror dark fantasy, late-Victorian 1897 Carpathian winter inspired by Bram Stoker's Dracula. SCENE: the aftermath of a MASSACRE at a missionary camp on a snowfield. Torn and collapsed canvas tents, scattered crates, dark frozen blood pooled and spattered across the snow, a large wooden CROSS snapped and leaning crookedly into the ground. A faint dead campfire. Quiet, grim, haunting — the player should feel they arrived too late. A blood-red moon hangs low in a cold sky. Cold palette: frost-white, pale ice-blue, slate-grey, deep midnight blue; crimson blood-red is the ONLY warm accent (moon, frozen blood). Painterly brushwork, volumetric snow-mist, subtle film grain. Tasteful gothic dread, NOT gore-explicit. NO text, NO logo, NO watermark, NO UI, NO living characters, NO frame border. NOT pixel art, NOT photoreal, NOT Castlevania."
+  },
+  {
+    "_tier": "1 — Backgrounds",
+    "path": "assets/concept/environment/env_bg_den.png",
+    "aspect": "16:9",
+    "prompt": "A 16:9 widescreen painterly matte-painting background for a 2D side-scroller boss arena, Gothic-horror dark fantasy, late-Victorian 1897 Carpathian winter inspired by Bram Stoker's Dracula. SCENE: a narrow rocky mountain ravine / wolf DEN, high jagged ice-rock walls hemming in a snowy floor littered with cracked animal BONES and antlers. A choke of red mist seals the entrance behind. The space opens into an arena-like clearing under a blood-red moon, faint claw-marks on the rock. Cold palette: frost-white, pale ice-blue, slate-grey, deep midnight blue; crimson blood-red is the ONLY warm accent (moon, red mist). Ominous, enclosed, predatory. Painterly brushwork, volumetric mist, subtle film grain. NO text, NO logo, NO watermark, NO UI, NO characters, NO frame border. NOT pixel art, NOT photoreal, NOT Castlevania."
+  },
+
+  {
+    "_tier": "2 — Parallax layers (snow)",
+    "path": "assets/concept/environment/env_parallax_far_snow.png",
+    "aspect": "16:9",
+    "prompt": "A 16:9 seamless-tileable FAR parallax background layer for a 2D side-scroller, Gothic winter. Distant jagged Carpathian mountain peaks capped with snow, a vast blood-red full moon, hazy blizzard atmosphere, very low contrast and desaturated so it reads as far away. Cold palette frost-white, ice-blue, midnight blue with the red moon as the only warm accent. Painterly, soft, atmospheric. Horizontally tileable left-right. NO text, NO UI, NO characters, NO frame, NO foreground detail. NOT pixel art, NOT photoreal."
+  },
+  {
+    "_tier": "2 — Parallax layers (snow)",
+    "path": "assets/concept/environment/env_parallax_mid_snow.png",
+    "aspect": "16:9",
+    "prompt": "A 16:9 horizontally-tileable MID parallax layer for a 2D side-scroller, Gothic winter. A ridge line of snow-laden dark pine trees and rocky outcrops in silhouette, medium contrast, drifting snow-mist between them, cold blue-grey palette with a faint crimson glow. Mostly lower half occupied by the treeline, upper half transparent-feeling open sky. Tileable left-right. NO text, NO UI, NO characters, NO frame. NOT pixel art, NOT photoreal."
+  },
+  {
+    "_tier": "2 — Parallax layers (snow)",
+    "path": "assets/concept/environment/env_parallax_near_snow.png",
+    "aspect": "16:9",
+    "prompt": "A 16:9 horizontally-tileable NEAR parallax layer for a 2D side-scroller, Gothic winter. Foreground snow-covered pine boughs, frosted rocks and snowdrifts in darker silhouette, higher contrast, occupying the bottom and sides of the frame with the center clear for gameplay. Cold blue-white palette, crimson rim accent. Tileable left-right. NO text, NO UI, NO characters, NO frame. NOT pixel art, NOT photoreal."
+  },
+
+  {
+    "_tier": "3 — Tileset, props, sanctuary",
+    "path": "assets/concept/environment/env_tileset_snow.png",
+    "aspect": "1:1",
+    "prompt": "A clean 2D platformer TILESET sheet laid out on a grid, on a plain flat background for easy cutout. Late-Victorian Carpathian winter theme. Include: snow-capped stone/rock ground tiles (top, middle, corner, edge variants), cracked blue ICE platform tiles (translucent, slippery-looking), bare frozen earth, and a few snowdrift edge pieces. Cohesive painterly pixel-HD style, cold frost-white and slate-grey palette with pale ice-blue, faint crimson grime accents. Crisp readable tiles, consistent lighting from upper-left. NO text, NO UI, NO characters, NO watermark, NO frame border."
+  },
+  {
+    "_tier": "3 — Tileset, props, sanctuary",
+    "path": "assets/concept/environment/env_props_snow.png",
+    "aspect": "4:3",
+    "prompt": "A sheet of separated 2D game PROP sprites for a Gothic winter level, arranged in a grid on a plain flat background for easy cutout, each prop isolated with clear spacing, no overlap. Props: (1) a broken wooden cross snapped and leaning, (2) an overturned half-burned missionary horse-wagon, (3) a snow-buried tilted gravestone, (4) a pile of cracked animal bones and a skull, (5) a frozen cracked wooden barrel, (6) a broken wooden fence section, (7) stacked ruined stone-watchtower blocks, (8) a dead frosted pine stump. Painterly pixel-HD, cold frost-white / slate-grey palette, pale ice-blue shadows, sparse dark-crimson bloodstain accents. Consistent upper-left lighting, no baked ground shadow. NO text, NO UI, NO characters, NO watermark, NO frame border."
+  },
+  {
+    "_tier": "3 — Tileset, props, sanctuary",
+    "path": "assets/concept/environment/env_sanctuary_pass.png",
+    "aspect": "1:1",
+    "prompt": "A single 2D game environment object: an abandoned stone watchtower SANCTUARY save-point for a Gothic winter level, isolated on a plain flat background for easy cutout. A small ruined round stone watchtower base nestled against rock, snow piled on its broken parapet, with a softly glowing crimson-and-gold ritual altar / brazier at its foot (the save/purify shrine), faint warm holy-gold light contrasting the cold snow, a tattered banner. Inviting, safe, sacred amid the cold. Painterly pixel-HD, cold blue-white surroundings with a warm crimson-gold glowing accent at the altar. Upper-left lighting, no baked ground shadow. NO text, NO UI, NO characters, NO watermark, NO frame border."
+  },
+
+  {
+    "_tier": "4 — Boss: Pale Warg (Sói Trắng Khổng Lồ)",
+    "path": "assets/concept/bosses/pale_warg_design_sheet.png",
+    "aspect": "4:3",
+    "prompt": "A character DESIGN SHEET (turnaround: side, 3/4, front) of an original boss creature for a Gothic-horror game, isolated on a plain flat background for easy cutout. THE PALE WARG: a colossal spectral white wolf the size of a wagon, 'child of the night', fur like frost and moonlight with a faint blue sheen, blazing crimson eyes, frost-steam breath, claws and fangs streaked with red, a single crimson bloodstain blotch on its chest marking its taint, ancient predatory intelligence. Painterly pixel-HD, side-view orthographic, cold frost-white and ice-blue palette with crimson accents, dramatic upper-left lighting. NO text, NO UI, NO watermark, NO frame border. Original design, NOT Castlevania, NOT any film."
+  },
+  {
+    "_tier": "4 — Boss: Pale Warg",
+    "path": "assets/concept/bosses/pale_warg_dormant.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of THE PALE WARG boss DORMANT: the colossal white wolf curled and half-buried under a snow mound, barely distinguishable from a snowdrift, only a faint crimson glow leaking from one closed eye, frost-steam rising slowly. Isolated subject centered on a plain flat background for easy cutout, painterly pixel-HD, cold frost-white / ice-blue palette, crimson accent, upper-left lighting, no baked shadow. NO text, NO UI, NO frame. Original design, NOT Castlevania, NOT any film."
+  },
+  {
+    "_tier": "4 — Boss: Pale Warg",
+    "path": "assets/concept/bosses/pale_warg_rise.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of THE PALE WARG boss RISING: the colossal white wolf surging up out of the snow mound, snow cascading off its frost-white fur, head lifting, crimson eyes igniting, body uncoiling to full towering height. Isolated centered on a plain flat background for easy cutout, painterly pixel-HD, cold frost-white / ice-blue palette with crimson eyes, dynamic, upper-left lighting, no baked shadow. NO text, NO UI, NO frame. Original design, NOT Castlevania, NOT any film."
+  },
+  {
+    "_tier": "4 — Boss: Pale Warg",
+    "path": "assets/concept/bosses/pale_warg_idle.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of THE PALE WARG boss IDLE stance: the colossal frost-white wolf standing alert and broad, head low and predatory, hackles raised, crimson eyes fixed forward, frost-steam from its muzzle, tail level. Isolated centered on a plain flat background for easy cutout, painterly pixel-HD, cold frost-white / ice-blue palette with crimson accents, upper-left lighting, no baked shadow. NO text, NO UI, NO frame. Original design."
+  },
+  {
+    "_tier": "4 — Boss: Pale Warg",
+    "path": "assets/concept/bosses/pale_warg_howl.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of THE PALE WARG boss HOWLING (summon move): the colossal frost-white wolf head thrown back, jaws wide mid-howl, breath and a swirl of blizzard-white energy bursting upward, crimson eyes glowing fiercely. Isolated centered on a plain flat background for easy cutout, painterly pixel-HD, cold frost-white / ice-blue palette with crimson accents, dramatic, upper-left lighting, no baked shadow. NO text, NO UI, NO frame. Original design."
+  },
+  {
+    "_tier": "4 — Boss: Pale Warg",
+    "path": "assets/concept/bosses/pale_warg_lunge.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of THE PALE WARG boss LUNGING forward in a fanged charge, body stretched horizontal, front claws reaching, jaws snapping open, frost-trail and snow spray behind, crimson eyes blazing. Isolated centered on a plain flat background for easy cutout, painterly pixel-HD, cold frost-white / ice-blue palette with crimson accents, dynamic motion, upper-left lighting, no baked shadow. NO text, NO UI, NO frame. Original design."
+  },
+  {
+    "_tier": "4 — Boss: Pale Warg",
+    "path": "assets/concept/bosses/pale_warg_pounce.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of THE PALE WARG boss POUNCING down from above, airborne, all four limbs splayed and claws extended, mouth open, frost and snow trailing, seen as if leaping off a high ledge onto the player, crimson eyes blazing. Isolated centered on a plain flat background for easy cutout, painterly pixel-HD, cold frost-white / ice-blue palette with crimson accents, dramatic, upper-left lighting, no baked shadow. NO text, NO UI, NO frame. Original design."
+  },
+  {
+    "_tier": "4 — Boss: Pale Warg",
+    "path": "assets/concept/bosses/pale_warg_ice_breath.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of THE PALE WARG boss exhaling an ICE BREATH cone: the colossal frost-white wolf head lowered, jaws open blasting a cone of pale-blue freezing mist and ice shards forward and down, crimson eyes glowing through the frost. Isolated centered on a plain flat background for easy cutout, painterly pixel-HD, cold frost-white / ice-blue palette with crimson accents, upper-left lighting, no baked shadow. NO text, NO UI, NO frame. Original design."
+  },
+  {
+    "_tier": "4 — Boss: Pale Warg",
+    "path": "assets/concept/bosses/pale_warg_enrage.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of THE PALE WARG boss PHASE-2 ENRAGED: the colossal wolf bristling and larger, fur frosted spiky and crackling with cold, the crimson chest bloodstain spread and glowing brighter, eyes burning intense red, a roiling aura of blizzard wind around it. Isolated centered on a plain flat background for easy cutout, painterly pixel-HD, cold frost-white / ice-blue palette with intensified crimson, menacing, upper-left lighting, no baked shadow. NO text, NO UI, NO frame. Original design."
+  },
+  {
+    "_tier": "4 — Boss: Pale Warg",
+    "path": "assets/concept/bosses/pale_warg_death.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of THE PALE WARG boss DEATH: the colossal white wolf collapsing onto its side into the snow, dissolving into melting snow and rising wisps of red mist, eyes dimming from crimson to grey, frost-steam fading. Isolated centered on a plain flat background for easy cutout, painterly pixel-HD, cold frost-white / ice-blue palette with fading crimson, somber, upper-left lighting, no baked shadow. NO text, NO UI, NO frame. Original design."
+  },
+
+  {
+    "_tier": "5 — Enemy: Tainted Wolf (Sói Nhiễm Độc)",
+    "path": "assets/concept/enemies/wolf_design_sheet.png",
+    "aspect": "4:3",
+    "prompt": "A character DESIGN SHEET (side, 3/4, front) of a common enemy for a Gothic-horror game, isolated on a plain flat background for easy cutout. TAINTED WOLF: a lean Carpathian timber wolf corrupted by tainted blood — matted grey-white winter fur, ribs showing, glowing crimson eyes, black ichor dripping from its jaws, hackles raised, fast and feral. Painterly pixel-HD, side-view orthographic, cold slate-grey / frost-white palette with crimson eyes and dark-blood accents, dramatic upper-left lighting. NO text, NO UI, NO watermark, NO frame border. Original design, NOT Castlevania."
+  },
+  {
+    "_tier": "5 — Enemy: Tainted Wolf",
+    "path": "assets/concept/enemies/wolf_idle.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of a TAINTED WOLF standing idle, alert and hunched, head low, crimson eyes, matted grey-white winter fur, black ichor at the muzzle. Isolated centered on a plain flat background for easy cutout, painterly pixel-HD, cold slate-grey / frost-white palette with crimson accents, upper-left lighting, no baked shadow. NO text, NO UI, NO frame."
+  },
+  {
+    "_tier": "5 — Enemy: Tainted Wolf",
+    "path": "assets/concept/enemies/wolf_walk.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of a TAINTED WOLF in a prowling walk, mid-stride, head low and stalking, crimson eyes, matted grey-white winter fur. Isolated centered on a plain flat background for easy cutout, painterly pixel-HD, cold slate-grey / frost-white palette with crimson accents, upper-left lighting, no baked shadow. NO text, NO UI, NO frame."
+  },
+  {
+    "_tier": "5 — Enemy: Tainted Wolf",
+    "path": "assets/concept/enemies/wolf_windup.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of a TAINTED WOLF in an attack WIND-UP: crouched back on its haunches, coiling to spring, weight loaded, hackles spiked, jaws beginning to open, crimson eyes flaring (clear telegraph pose). Isolated centered on a plain flat background for easy cutout, painterly pixel-HD, cold slate-grey / frost-white palette with crimson accents, upper-left lighting, no baked shadow. NO text, NO UI, NO frame."
+  },
+  {
+    "_tier": "5 — Enemy: Tainted Wolf",
+    "path": "assets/concept/enemies/wolf_lunge.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of a TAINTED WOLF LUNGING / striking: body stretched fully horizontal mid-leap, front claws reaching, jaws wide showing fangs and black ichor, snow spray behind, crimson eyes blazing. Isolated centered on a plain flat background for easy cutout, painterly pixel-HD, cold slate-grey / frost-white palette with crimson accents, dynamic, upper-left lighting, no baked shadow. NO text, NO UI, NO frame."
+  },
+  {
+    "_tier": "5 — Enemy: Tainted Wolf",
+    "path": "assets/concept/enemies/wolf_recover.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of a TAINTED WOLF in attack RECOVERY: landed and off-balance after a lunge, head dipped, legs splayed, briefly vulnerable, crimson eyes. Isolated centered on a plain flat background for easy cutout, painterly pixel-HD, cold slate-grey / frost-white palette with crimson accents, upper-left lighting, no baked shadow. NO text, NO UI, NO frame."
+  },
+  {
+    "_tier": "5 — Enemy: Tainted Wolf",
+    "path": "assets/concept/enemies/wolf_howl.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of a TAINTED WOLF HOWLING to summon the pack: head thrown back, jaws open mid-howl, throat extended, crimson eyes, faint breath vapor rising. Isolated centered on a plain flat background for easy cutout, painterly pixel-HD, cold slate-grey / frost-white palette with crimson accents, upper-left lighting, no baked shadow. NO text, NO UI, NO frame."
+  },
+  {
+    "_tier": "5 — Enemy: Tainted Wolf",
+    "path": "assets/concept/enemies/wolf_hurt.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of a TAINTED WOLF being HURT / flinching: recoiling backward, head snapped aside, a red impact flash, fur bristling. Isolated centered on a plain flat background for easy cutout, painterly pixel-HD, cold slate-grey / frost-white palette with crimson accents, upper-left lighting, no baked shadow. NO text, NO UI, NO frame."
+  },
+  {
+    "_tier": "5 — Enemy: Tainted Wolf",
+    "path": "assets/concept/enemies/wolf_death.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of a TAINTED WOLF DYING: collapsing onto its side into snow, legs buckling, wisps of red mist rising, crimson eyes dimming to grey. Isolated centered on a plain flat background for easy cutout, painterly pixel-HD, cold slate-grey / frost-white palette with fading crimson, upper-left lighting, no baked shadow. NO text, NO UI, NO frame."
+  },
+
+  {
+    "_tier": "6 — Enemy: Plague Crow (reskin bay), NPC, VFX, ability icons",
+    "path": "assets/concept/enemies/crow_fly.png",
+    "aspect": "1:1",
+    "prompt": "Side-view sprite of a PLAGUE CROW, a large corrupted black crow flying with wings spread, oily black feathers with a faint crimson sheen, milky red eyes, beak stained dark, wisps of cold vapor off the wingtips. Isolated centered on a plain flat background for easy cutout, painterly pixel-HD, cold midnight-blue / black palette with crimson eye accent, upper-left lighting, no baked shadow. NO text, NO UI, NO frame."
+  },
+  {
+    "_tier": "6 — Crow/NPC/VFX/icons",
+    "path": "assets/concept/enemies/crow_swoop.png",
+    "aspect": "1:1",
+    "prompt": "Side-view sprite of a PLAGUE CROW diving/SWOOPING down to attack, wings swept back, beak and claws leading, body angled steeply downward, oily black feathers with crimson sheen, milky red eyes. Isolated centered on a plain flat background for easy cutout, painterly pixel-HD, cold midnight-blue / black palette with crimson accent, dynamic, upper-left lighting, no baked shadow. NO text, NO UI, NO frame."
+  },
+  {
+    "_tier": "6 — Crow/NPC/VFX/icons",
+    "path": "assets/concept/enemies/crow_death.png",
+    "aspect": "1:1",
+    "prompt": "Side-view sprite of a PLAGUE CROW dying mid-air, wings crumpling, a scatter of black feathers and a small puff of red mist, milky eyes going dark. Isolated centered on a plain flat background for easy cutout, painterly pixel-HD, cold midnight-blue / black palette with fading crimson, upper-left lighting, no baked shadow. NO text, NO UI, NO frame."
+  },
+  {
+    "_tier": "6 — Crow/NPC/VFX/icons",
+    "path": "assets/concept/enemies/npc_survivor_missionary.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of a friendly NPC: a DYING MISSIONARY SURVIVOR, a gaunt man in a tattered 1897 black missionary cassock and travel coat dusted with snow and dark blood, slumped and propped weakly on one arm against an unseen wagon, clutching a worn leather journal to his chest, pale frightened face, breath fogging. Pitiable, fragile, not a threat. Isolated centered on a plain flat background for easy cutout, painterly pixel-HD, cold frost-white / slate palette with dark-crimson bloodstain accents, upper-left lighting, no baked shadow. NO text, NO UI, NO frame. Original design."
+  },
+  {
+    "_tier": "6 — Crow/NPC/VFX/icons",
+    "path": "assets/concept/vfx/vfx_ice_patch.png",
+    "aspect": "1:1",
+    "prompt": "A 2D game VFX sprite of a slippery patch of cracked translucent ICE on the ground, top-down-ish foreshortened oval, pale blue with white frost rime and subtle cracks, faint glossy highlight. Isolated on a plain flat background for easy cutout. Painterly pixel-HD, cold ice-blue palette, no baked shadow. NO text, NO UI, NO frame, NO characters."
+  },
+  {
+    "_tier": "6 — Crow/NPC/VFX/icons",
+    "path": "assets/concept/vfx/vfx_ice_breath_cone.png",
+    "aspect": "1:1",
+    "prompt": "A 2D game VFX sprite of a freezing BREATH CONE blast: a horizontal cone of pale-blue frosty mist with flying ice shards and snow particles, fading from dense at the source to wispy at the tip, semi-transparent. Isolated on a plain flat background for easy cutout. Painterly pixel-HD, cold ice-blue / white palette, no baked shadow. NO text, NO UI, NO frame, NO characters."
+  },
+  {
+    "_tier": "6 — Crow/NPC/VFX/icons",
+    "path": "assets/concept/vfx/vfx_blizzard_whiteout.png",
+    "aspect": "16:9",
+    "prompt": "A 16:9 full-screen GameVFX overlay texture: a blizzard WHITEOUT — dense wind-driven snow and white fog sweeping diagonally, heavier and brighter at the edges with a slightly clearer center (vignette feel), semi-transparent so it can be layered over gameplay. Pure cold white and pale ice-blue, no other colors. Soft painterly streaks of motion. NO text, NO UI, NO frame, NO characters, NO logo."
+  },
+  {
+    "_tier": "6 — Crow/NPC/VFX/icons",
+    "path": "assets/concept/ui/icon_bat_form.png",
+    "aspect": "1:1",
+    "prompt": "A single square 2D game ABILITY ICON, isolated on a plain flat dark background, painterly pixel-HD gothic style. Subject: BAT FORM (Hoa Doi) glide ability — a stylized silhouette of a hunter dissolving into a small swirl of crimson bats taking flight, blood-mist trail. A 'dark vampiric power' feel: deep crimson and black with a faint red glow. Cohesive with a dark-fantasy skill bar. Subtle inner border/vignette ok. NO text, NO letters, NO watermark."
+  },
+  {
+    "_tier": "6 — Crow/NPC/VFX/icons",
+    "path": "assets/concept/ui/icon_grapple.png",
+    "aspect": "1:1",
+    "prompt": "A single square 2D game ABILITY ICON, isolated on a plain flat dark background, painterly pixel-HD gothic style. Subject: GRAPPLE HOOK (Moc Du) climb ability — an iron grappling hook on a taut rope arcing upward catching a stone ledge. A 'human technique, no corruption' feel: cold steel-grey and rope-brown with a faint holy-gold rim light (contrast to the crimson vampire powers). Cohesive with a dark-fantasy skill bar. Subtle inner border/vignette ok. NO text, NO letters, NO watermark."
+  }
+]

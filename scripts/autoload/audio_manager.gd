@@ -44,3 +44,17 @@ func play_music(stream: AudioStream, volume_db: float = 0.0) -> void:
 
 func stop_music() -> void:
 	_music.stop()
+
+# ---------- Path helpers: gọi bằng string path, no-op khi chưa có file ----------
+# Nhờ vậy code gameplay có thể wire sẵn audio trước khi asset được drop vào;
+# khi file chưa tồn tại thì im lặng bỏ qua, KHÔNG crash.
+
+func play_sfx_path(path: String, volume_db: float = 0.0, pitch: float = 1.0) -> void:
+	if not ResourceLoader.exists(path):
+		return
+	play_sfx(load(path) as AudioStream, volume_db, pitch)
+
+func play_music_path(path: String, volume_db: float = -6.0) -> void:
+	if not ResourceLoader.exists(path):
+		return
+	play_music(load(path) as AudioStream, volume_db)

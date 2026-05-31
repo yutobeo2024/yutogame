@@ -33,6 +33,7 @@ var _focused_idx := 0
 func _ready() -> void:
 	get_tree().paused = false
 	load_panel.visible = false
+	AudioManager.play_music_path("res://assets/audio/music/menu.ogg", -8.0)
 	# Background art — load nếu có, không thì fallback ColorRect đen.
 	if FileAccess.file_exists(BG_PATH):
 		bg_image.texture = load(BG_PATH)

@@ -29,6 +29,9 @@ var _last_zone_scale := -1.0
 const VILLAGER_JSON := "res://assets/sprites/enemies/villager/villager_poses.json"
 const GLOBAL_SCALE := 0.072             # = player GLOBAL_SCALE → cao bằng player KHI cùng zone_scale_mul
 const ART_FACES := -1                   # art vẽ quay TRÁI → đảo chiều lật
+## Override cho biến thể art khác (vd Sói Nhiễm Ải 2): rỗng/0 = giữ Ải 1.
+@export var poses_json_path: String = ""
+@export var art_faces_override: int = 0
 var zone_scale_mul := 1.35              # set bởi level _update_zone (broadcast). Default outdoor.
 var _anims := {}
 var _anim_key := ""
@@ -54,9 +57,10 @@ func _ready() -> void:
 	_reset()
 
 func _load_anims() -> void:
-	if not FileAccess.file_exists(VILLAGER_JSON):
+	var jp := poses_json_path if poses_json_path != "" else VILLAGER_JSON
+	if not FileAccess.file_exists(jp):
 		return
-	var data: Variant = JSON.parse_string(FileAccess.get_file_as_string(VILLAGER_JSON))
+	var data: Variant = JSON.parse_string(FileAccess.get_file_as_string(jp))
 	if typeof(data) != TYPE_DICTIONARY:
 		return
 	sprite.centered = false
@@ -264,7 +268,8 @@ func _update_visual() -> void:
 	var face := _facing
 	if _state == S.CORPSE or _state == S.SKELETON:
 		face = -_facing
-	sprite.scale = Vector2(GLOBAL_SCALE * zone_scale_mul * ART_FACES * face,
+	var af := art_faces_override if art_faces_override != 0 else ART_FACES
+	sprite.scale = Vector2(GLOBAL_SCALE * zone_scale_mul * af * face,
 	                       GLOBAL_SCALE * zone_scale_mul)
 	# Scale collider theo zone để projectile (aim ở visual chest) thật sự hit được —
 	# duplicate shape per instance (tránh shared sub_resource ảnh hưởng tới villager khác).

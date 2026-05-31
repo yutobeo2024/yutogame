@@ -1,8 +1,8 @@
-[gd_scene load_steps=2 format=3]
+[gd_scene format=3 uid="uid://b24rmpcdg4due"]
 
-[ext_resource type="Script" path="res://scripts/ui/main_menu.gd" id="1"]
+[ext_resource type="Script" uid="uid://70mpb5cpvyuq" path="res://scripts/ui/main_menu.gd" id="1"]
 
-[node name="MainMenu" type="Control"]
+[node name="MainMenu" type="Control" unique_id=1745384571]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -11,7 +11,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1")
 
-[node name="BgColor" type="ColorRect" parent="."]
+[node name="BgColor" type="ColorRect" parent="." unique_id=2082645516]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -20,30 +20,32 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.05, 0.03, 0.05, 1)
 
-[node name="BgImage" type="TextureRect" parent="."]
+[node name="BgImage" type="TextureRect" parent="." unique_id=715681926]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 2
 expand_mode = 1
 stretch_mode = 6
-mouse_filter = 2
 
-[node name="BgVignette" type="ColorRect" parent="."]
+[node name="BgVignette" type="ColorRect" parent="." unique_id=1669597631]
 layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
+anchors_preset = -1
+anchor_right = 1.4640001
+anchor_bottom = 1.8560001
+offset_right = 0.039916992
+offset_bottom = -0.16003418
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0.0, 0.0, 0.0, 0.45)
 mouse_filter = 2
+color = Color(0, 0, 0, 0.45)
 
-[node name="LeftMargin" type="MarginContainer" parent="."]
+[node name="LeftMargin" type="MarginContainer" parent="." unique_id=7278877]
 layout_mode = 1
-anchor_top = 0.0
+anchors_preset = 9
 anchor_bottom = 1.0
 offset_left = 24.0
 offset_right = 360.0
@@ -53,41 +55,41 @@ theme_override_constants/margin_top = 18
 theme_override_constants/margin_right = 0
 theme_override_constants/margin_bottom = 32
 
-[node name="LeftStack" type="VBoxContainer" parent="LeftMargin"]
+[node name="LeftStack" type="VBoxContainer" parent="LeftMargin" unique_id=210554496]
 layout_mode = 2
 theme_override_constants/separation = 6
 
-[node name="TitleImage" type="TextureRect" parent="LeftMargin/LeftStack"]
+[node name="TitleImage" type="TextureRect" parent="LeftMargin/LeftStack" unique_id=2100389975]
 custom_minimum_size = Vector2(320, 110)
 layout_mode = 2
+mouse_filter = 2
 expand_mode = 1
 stretch_mode = 5
-mouse_filter = 2
 
-[node name="Title" type="Label" parent="LeftMargin/LeftStack"]
+[node name="Title" type="Label" parent="LeftMargin/LeftStack" unique_id=1025202900]
 visible = false
 custom_minimum_size = Vector2(0, 60)
 layout_mode = 2
 theme_override_colors/font_color = Color(0.95, 0.18, 0.22, 1)
-theme_override_colors/font_outline_color = Color(0.0, 0.0, 0.0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 6
 theme_override_font_sizes/font_size = 40
 text = "MÀN HUYẾT"
 
-[node name="Subtitle" type="Label" parent="LeftMargin/LeftStack"]
+[node name="Subtitle" type="Label" parent="LeftMargin/LeftStack" unique_id=1752297014]
 visible = false
 layout_mode = 2
 theme_override_colors/font_color = Color(0.85, 0.78, 0.72, 1)
-theme_override_colors/font_outline_color = Color(0.0, 0.0, 0.0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 3
 theme_override_font_sizes/font_size = 14
 text = "CRIMSON VEIL"
 
-[node name="UpdateBanner" type="Panel" parent="LeftMargin/LeftStack"]
+[node name="UpdateBanner" type="Panel" parent="LeftMargin/LeftStack" unique_id=619940204]
 custom_minimum_size = Vector2(280, 28)
 layout_mode = 2
 
-[node name="BannerLabel" type="Label" parent="LeftMargin/LeftStack/UpdateBanner"]
+[node name="BannerLabel" type="Label" parent="LeftMargin/LeftStack/UpdateBanner" unique_id=1761175935]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -95,88 +97,89 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_colors/font_color = Color(0.95, 0.65, 0.45, 1)
-theme_override_colors/font_outline_color = Color(0.0, 0.0, 0.0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 3
 theme_override_font_sizes/font_size = 11
-text = "Ải 1: Làng Biên Ải · v0.1"
+text = "Ải 1: Làng Biên Ải "
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Spacer" type="Control" parent="LeftMargin/LeftStack"]
+[node name="Spacer" type="Control" parent="LeftMargin/LeftStack" unique_id=745724038]
 custom_minimum_size = Vector2(0, 14)
 layout_mode = 2
 
-[node name="Menu" type="VBoxContainer" parent="LeftMargin/LeftStack"]
+[node name="Menu" type="VBoxContainer" parent="LeftMargin/LeftStack" unique_id=756264959]
 layout_mode = 2
 theme_override_constants/separation = 4
 
-[node name="Continue" type="Button" parent="LeftMargin/LeftStack/Menu"]
+[node name="Continue" type="Button" parent="LeftMargin/LeftStack/Menu" unique_id=336578510]
 custom_minimum_size = Vector2(280, 28)
 layout_mode = 2
 theme_override_colors/font_color = Color(0.92, 0.88, 0.82, 1)
-theme_override_colors/font_focus_color = Color(1.0, 0.55, 0.5, 1)
-theme_override_colors/font_hover_color = Color(1.0, 0.55, 0.5, 1)
-theme_override_colors/font_outline_color = Color(0.0, 0.0, 0.0, 1)
+theme_override_colors/font_focus_color = Color(1, 0.55, 0.5, 1)
+theme_override_colors/font_hover_color = Color(1, 0.55, 0.5, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 4
 theme_override_font_sizes/font_size = 16
-flat = true
 text = "▸ Continue"
+flat = true
 alignment = 0
 
-[node name="NewGame" type="Button" parent="LeftMargin/LeftStack/Menu"]
+[node name="NewGame" type="Button" parent="LeftMargin/LeftStack/Menu" unique_id=1989665445]
 custom_minimum_size = Vector2(280, 28)
 layout_mode = 2
 theme_override_colors/font_color = Color(0.92, 0.88, 0.82, 1)
-theme_override_colors/font_focus_color = Color(1.0, 0.55, 0.5, 1)
-theme_override_colors/font_hover_color = Color(1.0, 0.55, 0.5, 1)
-theme_override_colors/font_outline_color = Color(0.0, 0.0, 0.0, 1)
+theme_override_colors/font_focus_color = Color(1, 0.55, 0.5, 1)
+theme_override_colors/font_hover_color = Color(1, 0.55, 0.5, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 4
 theme_override_font_sizes/font_size = 16
-flat = true
 text = "  New Game"
+flat = true
 alignment = 0
 
-[node name="Load" type="Button" parent="LeftMargin/LeftStack/Menu"]
+[node name="Load" type="Button" parent="LeftMargin/LeftStack/Menu" unique_id=2042999360]
 custom_minimum_size = Vector2(280, 28)
 layout_mode = 2
 theme_override_colors/font_color = Color(0.92, 0.88, 0.82, 1)
-theme_override_colors/font_focus_color = Color(1.0, 0.55, 0.5, 1)
-theme_override_colors/font_hover_color = Color(1.0, 0.55, 0.5, 1)
-theme_override_colors/font_outline_color = Color(0.0, 0.0, 0.0, 1)
+theme_override_colors/font_focus_color = Color(1, 0.55, 0.5, 1)
+theme_override_colors/font_hover_color = Color(1, 0.55, 0.5, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 4
 theme_override_font_sizes/font_size = 16
-flat = true
 text = "  Load Game"
+flat = true
 alignment = 0
 
-[node name="Settings" type="Button" parent="LeftMargin/LeftStack/Menu"]
+[node name="Settings" type="Button" parent="LeftMargin/LeftStack/Menu" unique_id=1698874326]
 custom_minimum_size = Vector2(280, 28)
 layout_mode = 2
 theme_override_colors/font_color = Color(0.92, 0.88, 0.82, 1)
-theme_override_colors/font_focus_color = Color(1.0, 0.55, 0.5, 1)
-theme_override_colors/font_hover_color = Color(1.0, 0.55, 0.5, 1)
-theme_override_colors/font_outline_color = Color(0.0, 0.0, 0.0, 1)
+theme_override_colors/font_focus_color = Color(1, 0.55, 0.5, 1)
+theme_override_colors/font_hover_color = Color(1, 0.55, 0.5, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 4
 theme_override_font_sizes/font_size = 16
-flat = true
 text = "  Settings"
+flat = true
 alignment = 0
 
-[node name="Quit" type="Button" parent="LeftMargin/LeftStack/Menu"]
+[node name="Quit" type="Button" parent="LeftMargin/LeftStack/Menu" unique_id=894114384]
 custom_minimum_size = Vector2(280, 28)
 layout_mode = 2
 theme_override_colors/font_color = Color(0.92, 0.88, 0.82, 1)
-theme_override_colors/font_focus_color = Color(1.0, 0.55, 0.5, 1)
-theme_override_colors/font_hover_color = Color(1.0, 0.55, 0.5, 1)
-theme_override_colors/font_outline_color = Color(0.0, 0.0, 0.0, 1)
+theme_override_colors/font_focus_color = Color(1, 0.55, 0.5, 1)
+theme_override_colors/font_hover_color = Color(1, 0.55, 0.5, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 4
 theme_override_font_sizes/font_size = 16
-flat = true
 text = "  Quit"
+flat = true
 alignment = 0
 
-[node name="VersionLabel" type="Label" parent="."]
+[node name="VersionLabel" type="Label" parent="." unique_id=1288092017]
 layout_mode = 1
+anchors_preset = 2
 anchor_top = 1.0
 anchor_bottom = 1.0
 offset_left = 12.0
@@ -187,8 +190,9 @@ theme_override_colors/font_color = Color(0.6, 0.55, 0.5, 0.7)
 theme_override_font_sizes/font_size = 10
 text = "v0.1 — Pre-alpha"
 
-[node name="HintLabel" type="Label" parent="."]
+[node name="HintLabel" type="Label" parent="." unique_id=883204161]
 layout_mode = 1
+anchors_preset = 3
 anchor_left = 1.0
 anchor_top = 1.0
 anchor_right = 1.0
@@ -198,15 +202,16 @@ offset_top = -22.0
 offset_right = -12.0
 offset_bottom = -4.0
 theme_override_colors/font_color = Color(0.85, 0.78, 0.72, 0.85)
-theme_override_colors/font_outline_color = Color(0.0, 0.0, 0.0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 2
 theme_override_font_sizes/font_size = 11
 text = "[Enter] Select  [Esc] Quit"
 horizontal_alignment = 2
 
-[node name="LoadPanel" type="Panel" parent="."]
+[node name="LoadPanel" type="Panel" parent="." unique_id=1840130808]
 visible = false
 layout_mode = 1
+anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -218,7 +223,7 @@ offset_bottom = 100.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="VBox" type="VBoxContainer" parent="LoadPanel"]
+[node name="VBox" type="VBoxContainer" parent="LoadPanel" unique_id=153782862]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -231,18 +236,18 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 8
 
-[node name="Slot1" type="Button" parent="LoadPanel/VBox"]
+[node name="Slot1" type="Button" parent="LoadPanel/VBox" unique_id=550907211]
 layout_mode = 2
 text = "Slot 1"
 
-[node name="Slot2" type="Button" parent="LoadPanel/VBox"]
+[node name="Slot2" type="Button" parent="LoadPanel/VBox" unique_id=6747408]
 layout_mode = 2
 text = "Slot 2"
 
-[node name="Slot3" type="Button" parent="LoadPanel/VBox"]
+[node name="Slot3" type="Button" parent="LoadPanel/VBox" unique_id=995106187]
 layout_mode = 2
 text = "Slot 3"
 
-[node name="Back" type="Button" parent="LoadPanel/VBox"]
+[node name="Back" type="Button" parent="LoadPanel/VBox" unique_id=411960616]
 layout_mode = 2
 text = "Back"

@@ -62,3 +62,28 @@ ZONE_SQUARE,Village Square,Quảng Trường Làng
 ENDING_DAWN,Dawn,Bình Minh
 ENDING_THRONE,The Crimson Throne,Ngai Huyết
 ENDING_SEVERED,The Severed Line,Huyết Mạch Đứt Đoạn
+ENEMY_WOLF,Tainted Wolf,Sói Nhiễm Độc
+ENEMY_CROW,Tainted Crow,Quạ Nhiễm Độc
+BOSS_PALE_WARG,The Pale Warg,Sói Trắng Khổng Lồ
+SKILL_UNLOCKED,New Ability,Năng Lực Mới
+SKILL_UNLOCK_BAT,"Bat Form — glide across gaps. Hold to drift; the taint deepens with each use.","Hóa Dơi — lượn qua khe vực. Giữ để trôi; mỗi lần dùng, huyết nhiễm lại sâu thêm."
+SKILL_UNLOCK_GRAPPLE,"Grappling Hook — anchor to stone and climb. A hunter's tool; it leaves the blood clean.","Móc Đu — bám đá mà leo lên cao. Công cụ của thợ săn; nó giữ cho dòng máu sạch."
+ZONE_TREELINE,The Treeline,Cửa Rừng
+ZONE_PASS,The Borgo Pass,Đường Đèo Borgo
+ZONE_CAMP,The Mission Camp,Trại Truyền Giáo
+ZONE_DEN,The Wolf Den,Hẻm Sói
+CUT_AI2_INTRO_1,"The village falls away behind you. Ahead, the Borgo Pass climbs into the storm.","Ngôi làng lùi lại sau lưng. Phía trước, đèo Borgo vươn lên giữa cơn bão."
+CUT_AI2_INTRO_2,"The first snow has come early — yet it does not fall white. Where the taint seeps through, it falls the colour of a wound.","Tuyết đầu mùa đến sớm — nhưng không rơi trắng. Nơi huyết nhiễm thấm qua, tuyết rơi màu vết thương."
+CUT_AI2_INTRO_3,"Something hunts these heights, and it does not hunt alone. Listen — the children of the night have begun their song.","Có thứ gì đó săn mồi trên những đỉnh cao này, và nó không săn một mình. Lắng nghe đi — lũ con của màn đêm đã cất tiếng hát."
+CUT_AI2_OUTRO_1,"The Pale Warg dissolves into the snow it was born from, and the howling falls silent at last.","Sói Trắng tan vào lớp tuyết đã sinh ra nó, và tiếng tru cuối cùng cũng lặng."
+CUT_AI2_OUTRO_2,"In your hand, Harker's journal is still warm. The castle stands upon the ridge now — no longer a rumour, but a road's end.","Trong tay ngươi, nhật ký của Harker còn ấm. Tòa lâu đài giờ sừng sững trên sống núi — không còn là lời đồn, mà là điểm cuối của con đường."
+JOURNAL_PASS_1_TITLE,The First Howl at Night,Tiếng Tru Đêm Đầu
+JOURNAL_PASS_1_BODY,"A hunter went up the pass three days before me, crossbow on his back and salt in his pockets. I found the crossbow today, half-buried, the string snapped. The snow around it was not white. They do not kill quickly here — they call to one another first.","Một thợ săn lên đèo trước tôi ba ngày, nỏ vác sau lưng, muối nhét đầy túi. Hôm nay tôi tìm thấy cây nỏ, vùi nửa trong tuyết, dây đã đứt. Tuyết quanh nó không còn trắng. Ở đây chúng không giết nhanh — trước hết, chúng gọi nhau."
+JOURNAL_PASS_2_TITLE,The Snow No Longer White,Tuyết Không Còn Trắng
+JOURNAL_PASS_2_BODY,"We carried the cross as far as the second ridge. Brother Anton drank from a stream that ran pink and would not stop shivering by nightfall. By morning he ran with them on all fours. God forgive me — I left him to the storm and did not look back.","Chúng tôi vác cây thánh giá tới tận sống núi thứ hai. Thầy Anton uống nước từ con suối chảy màu hồng, rồi run không ngớt khi đêm xuống. Đến sáng, thầy chạy cùng bầy sói, bốn chân chạm đất. Lạy Chúa tha thứ — tôi bỏ thầy lại cho cơn bão và không dám ngoảnh đầu."
+JOURNAL_HARKER_TITLE,From the Journal of Jonathan Harker,Trích Nhật Ký Jonathan Harker
+JOURNAL_HARKER_BODY,"Years have passed, yet I write the same warning my own hand set down in that castle long ago: he is not dead, only patient. The pass is his threshold and the wolves are his hounds. If you read this, traveller, then you carry my blood or his — and on these heights the two are no longer easy to tell apart.","Bao năm đã trôi qua, nhưng tôi vẫn viết lại đúng lời cảnh báo mà chính tay tôi từng ghi trong tòa lâu đài năm xưa: hắn chưa chết, chỉ đang kiên nhẫn. Con đèo là ngưỡng cửa của hắn, và lũ sói là bầy chó săn. Nếu ngươi đọc được dòng này, hỡi lữ khách, thì ngươi đang mang dòng máu của tôi — hoặc của hắn — và trên những đỉnh cao này, hai thứ ấy đã chẳng còn dễ phân biệt."
+NPC_SURVIVOR_NAME,The Dying Missionary,Người Truyền Giáo Hấp Hối
+NPC_SURVIVOR_LOW,"You — your eyes are still your own. Take this, the Harker journal; we carried it to prove he lives. Beware the white beast in the gorge… it does not bleed like the others.","Ngươi… mắt ngươi vẫn còn là của ngươi. Cầm lấy đi, nhật ký Harker; chúng tôi mang nó tới để chứng minh hắn còn sống. Coi chừng con quái trắng trong hẻm núi… nó không chảy máu như những thứ khác."
+NPC_SURVIVOR_HIGH,"Stay back — your eyes, they burn red like theirs… No. Take the journal, take it and go, only do not let me see that smile—","Tránh ra — mắt ngươi, cháy đỏ như lũ chúng nó… Không. Cầm lấy cuốn nhật ký, cầm rồi đi đi, chỉ xin đừng để ta thấy nụ cười ấy—"
+NPC_SURVIVOR_DEATH,The missionary goes still. The journal slips from his hand into the snow.,Người truyền giáo lặng đi. Cuốn nhật ký tuột khỏi tay ông, rơi xuống tuyết.

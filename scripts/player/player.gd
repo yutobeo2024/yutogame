@@ -705,6 +705,7 @@ func _do_jump() -> void:
 	_jumps_left -= 1
 	_impulse = Vector2(0.82, 1.22)           # vươn cao khi bật nhảy (không xoay)
 	_change_state(State.JUMP)
+	AudioManager.play_sfx_path("res://assets/audio/sfx/jump.ogg")
 
 func _do_dash() -> void:
 	# Lướt máu — năng lực ma cà rồng: +Huyết Nhiễm, có i-frame (FR-1.3 / FR-3.2).
@@ -714,6 +715,7 @@ func _do_dash() -> void:
 	_impulse = Vector2(1.12, 0.94)           # nhẹ — pose dash lo phần lực
 	CorruptionManager.add(dash_corruption)
 	_change_state(State.DASH)
+	AudioManager.play_sfx_path("res://assets/audio/sfx/dash.ogg")
 
 func _do_roll() -> void:
 	# Lăn né — i-frame, không đổi Huyết Nhiễm (FR-1.4).
@@ -830,6 +832,7 @@ func _do_crossbow() -> void:
 	_ranged2_cd = ranged_weapon_2.ranged_cooldown
 	_cast_anim_key = "crossbow"
 	_cast_anim_t = 0.35
+	AudioManager.play_sfx_path("res://assets/audio/sfx/crossbow.ogg")
 	var proj := preload("res://scenes/systems/projectile.tscn").instantiate()
 	var host := get_parent()
 	if host == null:
@@ -852,6 +855,7 @@ func _do_blood_burst() -> void:
 	_burst_cd = burst_cooldown
 	_cast_anim_key = "burst"
 	_cast_anim_t = 0.5
+	AudioManager.play_sfx_path("res://assets/audio/sfx/blood_burst.ogg")
 	var corr := CorruptionManager.get_value()
 	var dmg: float = burst_damage_base + corr * burst_damage_per_corr   # mạnh dần theo Huyết Nhiễm (FR-3.3)
 	var healed := 0.0
@@ -896,12 +900,17 @@ func _spawn_burst_vfx() -> void:
 	tw.tween_callback(spr.queue_free)
 
 # -------------------------------------------------------- HÓA DƠI (Bat Form)
+## Năng lực mở khoá Metroidvania (relic Ải 2): chỉ dùng được khi đã nhặt relic
+## tương ứng. Save mới khởi tạo story_flags = {} → khoá tới khi mở (giữ Ải 1 nguyên vẹn).
+func _has_ability(flag: String) -> bool:
+	return bool(SaveManager.current.get("story_flags", {}).get(flag, false))
+
 func _try_bat_form() -> void:
 	if _bat_cd > 0.0 or _bat_t > 0.0:
 		return
 	if _state == State.DEAD or _state == State.HURT or _state == State.GRAPPLE:
 		return
-	if Input.is_action_just_pressed("bat_form"):
+	if Input.is_action_just_pressed("bat_form") and _has_ability("ability_bat_form"):
 		_do_bat_form()
 
 func _do_bat_form() -> void:
@@ -911,6 +920,7 @@ func _do_bat_form() -> void:
 	CorruptionManager.add(bat_corruption)
 	_spawn_bat_swarm()
 	_change_state(State.BAT_FORM)
+	AudioManager.play_sfx_path("res://assets/audio/sfx/bat_transform.ogg")
 
 func _spawn_bat_swarm() -> void:
 	var first: Texture2D = load("res://assets/sprites/vfx/swarm_0.png")
@@ -941,10 +951,7 @@ func _state_bat(delta: float) -> void:
 		if tex:
 			_bat_swarm.texture = tex
 	if _bat_t <= 0.0:
-		_invincible = false
-		if _bat_swarm and is_instance_valid(_bat_swarm):
-			_bat_swarm.queue_free()
-			_bat_swarm = null
+		# Cleanup chạy bên trong _change_state → _exit_bat_form.
 		_change_state(State.FALL if not is_on_floor() else State.IDLE)
 
 # -------------------------------------------------------- MÓC ĐU (Grappling Hook)
@@ -953,7 +960,7 @@ func _try_grapple() -> void:
 		return
 	if _state == State.DEAD or _state == State.HURT or _state == State.GRAPPLE:
 		return
-	if Input.is_action_just_pressed("grapple"):
+	if Input.is_action_just_pressed("grapple") and _has_ability("ability_grapple"):
 		_do_grapple()
 
 func _do_grapple() -> void:
@@ -1140,6 +1147,10 @@ func _begin_attack(_reset_buffer: bool) -> void:
 	velocity.x = _facing * lunge * _msc()
 	_combo_seq.append(_combo_type)
 	_change_state(State.ATTACK)
+	AudioManager.play_sfx_path(
+		"res://assets/audio/sfx/attack_heavy.ogg" if _combo_type == COMBO_HEAVY
+		else "res://assets/audio/sfx/attack_light.ogg",
+		0.0, randf_range(0.92, 1.08))
 
 # ---------------------------------------------------------------- hit detection
 func _process_attack_hits() -> void:
@@ -1298,6 +1309,7 @@ func take_hit(damage: float, from_dir: int = 0, _source: Object = null) -> void:
 	_add_rage(rage_gain_take_hit)                     # tuyệt vọng → nạp nộ
 	_change_state(State.HURT)
 	_start_invincibility(hurt_invincibility)
+	AudioManager.play_sfx_path("res://assets/audio/sfx/player_hurt.ogg", 0.0, randf_range(0.95, 1.05))
 
 func _heal(amount: float) -> void:
 	_health = minf(max_health, _health + amount)
@@ -1328,6 +1340,7 @@ func _die() -> void:
 	velocity = Vector2.ZERO
 	_set_attack_hitbox_enabled(false)
 	_change_state(State.DEAD)
+	AudioManager.play_sfx_path("res://assets/audio/sfx/player_death.ogg")
 	died.emit()
 
 ## GameManager gọi sau RESPAWN_DELAY (Phương án A — giữ tiến trình).
@@ -1523,5 +1536,16 @@ func _wall_normal_dir() -> int:
 func _change_state(new_state: int) -> void:
 	if _state == new_state:
 		return
+	# Rời BAT_FORM bằng BẤT KỲ đường nào (timer hết, control_locked, HURT…) đều phải
+	# dọn đàn dơi overlay + reset _invincible — tránh kẹt sprite dơi đè lên player.
+	if _state == State.BAT_FORM and new_state != State.BAT_FORM:
+		_exit_bat_form()
 	_state = new_state
 	_state_timer = maxf(_state_timer, 0.0)
+
+func _exit_bat_form() -> void:
+	_bat_t = 0.0
+	_invincible = false
+	if _bat_swarm and is_instance_valid(_bat_swarm):
+		_bat_swarm.queue_free()
+	_bat_swarm = null

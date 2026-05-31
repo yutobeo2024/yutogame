@@ -1,0 +1,50 @@
+[
+  {
+    "path": "assets/concept/bosses/warg_idle_b.png",
+    "ref": "assets/concept/bosses/pale_warg_idle.png",
+    "aspect": "1:1",
+    "prompt": "Using the SAME colossal frost-white wolf creature from the reference image (identical fur, body proportions, blazing red eyes, blue-white coloring, frost breath, facing RIGHT), redraw it as an IDLE breathing frame: standing in the same spot, head slightly RAISED and chest expanded as it inhales, weight even. Full body fully inside frame, nothing cropped. Solid flat pure chroma-key GREEN (#00FF00) background, no shadow. Same painterly pixel-HD art style as the reference. No text, no UI, no border."
+  },
+  {
+    "path": "assets/concept/bosses/warg_idle_c.png",
+    "ref": "assets/concept/bosses/pale_warg_idle.png",
+    "aspect": "1:1",
+    "prompt": "Using the SAME colossal frost-white wolf from the reference image (identical fur, proportions, red eyes, facing RIGHT), redraw it as an IDLE breathing frame: head slightly LOWERED and chest settled as it exhales, a small puff of frost-breath, weight even. Full body fully inside frame, nothing cropped. Solid flat pure chroma-key GREEN (#00FF00) background, no shadow. Same painterly pixel-HD style. No text, no UI, no border."
+  },
+  {
+    "path": "assets/concept/bosses/warg_walk_0.png",
+    "ref": "assets/concept/bosses/pale_warg_idle.png",
+    "aspect": "1:1",
+    "prompt": "Using the SAME colossal frost-white wolf from the reference image (identical fur, proportions, red eyes, facing RIGHT), redraw it WALKING — mid-stride, front-LEFT leg reaching forward and front-right leg back, hind legs mirrored, head low and stalking. Full body fully inside frame, nothing cropped. Solid flat pure chroma-key GREEN (#00FF00) background, no shadow. Same painterly pixel-HD style. No text, no UI, no border."
+  },
+  {
+    "path": "assets/concept/bosses/warg_walk_1.png",
+    "ref": "assets/concept/bosses/pale_warg_idle.png",
+    "aspect": "1:1",
+    "prompt": "Using the SAME colossal frost-white wolf from the reference image (identical fur, proportions, red eyes, facing RIGHT), redraw it WALKING — legs passing under the body in a contact pose (all four legs gathered toward center), body slightly compressed, head low. Full body fully inside frame, nothing cropped. Solid flat pure chroma-key GREEN (#00FF00) background, no shadow. Same painterly pixel-HD style. No text, no UI, no border."
+  },
+  {
+    "path": "assets/concept/bosses/warg_walk_2.png",
+    "ref": "assets/concept/bosses/pale_warg_idle.png",
+    "aspect": "1:1",
+    "prompt": "Using the SAME colossal frost-white wolf from the reference image (identical fur, proportions, red eyes, facing RIGHT), redraw it WALKING — mid-stride with OPPOSITE legs to a normal stride: front-RIGHT leg reaching forward and front-left back, head low and stalking. Full body fully inside frame, nothing cropped. Solid flat pure chroma-key GREEN (#00FF00) background, no shadow. Same painterly pixel-HD style. No text, no UI, no border."
+  },
+  {
+    "path": "assets/concept/bosses/warg_walk_3.png",
+    "ref": "assets/concept/bosses/pale_warg_idle.png",
+    "aspect": "1:1",
+    "prompt": "Using the SAME colossal frost-white wolf from the reference image (identical fur, proportions, red eyes, facing RIGHT), redraw it WALKING — the other contact pose, legs gathered under body mid-step, body extended slightly, head low. Full body fully inside frame, nothing cropped. Solid flat pure chroma-key GREEN (#00FF00) background, no shadow. Same painterly pixel-HD style. No text, no UI, no border."
+  },
+  {
+    "path": "assets/concept/bosses/warg_windup_0.png",
+    "ref": "assets/concept/bosses/pale_warg_idle.png",
+    "aspect": "1:1",
+    "prompt": "Using the SAME colossal frost-white wolf from the reference image (identical fur, proportions, red eyes, facing RIGHT), redraw it in an ATTACK WIND-UP telegraph: crouched LOW on its haunches, weight loaded back, front body dipped, hackles spiking up, jaws beginning to open, muscles coiled to spring forward. Full body fully inside frame, nothing cropped. Solid flat pure chroma-key GREEN (#00FF00) background, no shadow. Same painterly pixel-HD style. No text, no UI, no border."
+  },
+  {
+    "path": "assets/concept/bosses/warg_windup_1.png",
+    "ref": "assets/concept/bosses/pale_warg_idle.png",
+    "aspect": "1:1",
+    "prompt": "Using the SAME colossal frost-white wolf from the reference image (identical fur, proportions, red eyes, facing RIGHT), redraw it in a deeper ATTACK WIND-UP: coiled even lower and tenser, haunches fully compressed, head drawn back, jaws wide, an instant from lunging. Full body fully inside frame, nothing cropped. Solid flat pure chroma-key GREEN (#00FF00) background, no shadow. Same painterly pixel-HD style. No text, no UI, no border."
+  }
+]

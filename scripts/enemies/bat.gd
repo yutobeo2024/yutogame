@@ -18,6 +18,9 @@ enum S { HOVER, CHASE, SWOOP, RETREAT, HURT, DEAD, CORPSE, SKELETON }
 const POSES_JSON := "res://assets/sprites/enemies/bat/bat_poses.json"
 const GLOBAL_SCALE := 0.063                   # 0.88× player → dơi bay tự nhiên nhỏ hơn người
 const ART_FACES := -1                         # art vẽ quay TRÁI → đảo chiều lật
+## Override cho biến thể art khác (vd Quạ dịch Ải 2): rỗng/0 = giữ Ải 1.
+@export var poses_json_path: String = ""
+@export var art_faces_override: int = 0
 var zone_scale_mul := 1.35                    # set bởi level _update_zone (broadcast)
 
 @onready var visual: Node2D = $Visual
@@ -212,9 +215,10 @@ func reset_to_spawn() -> void:
 
 # ---------------------------------------------------------------- visual (sprite frames)
 func _load_anims() -> void:
-	if not FileAccess.file_exists(POSES_JSON):
+	var jp := poses_json_path if poses_json_path != "" else POSES_JSON
+	if not FileAccess.file_exists(jp):
 		return
-	var d: Variant = JSON.parse_string(FileAccess.get_file_as_string(POSES_JSON))
+	var d: Variant = JSON.parse_string(FileAccess.get_file_as_string(jp))
 	if typeof(d) != TYPE_DICTIONARY:
 		return
 	sprite.centered = false
@@ -244,7 +248,8 @@ func _update_visual(delta: float) -> void:
 	var tint := Color(2.0, 1.0, 1.0) if _flash_t > 0.0 else Color.WHITE
 	sprite.modulate = sprite.modulate.lerp(tint, clampf(delta * 16.0, 0.0, 1.0))
 	# Scale theo zone — dơi giữ tỉ lệ 0.88× player ở mọi zone (xem docs/SCALE_RULES.md).
-	sprite.scale = Vector2(GLOBAL_SCALE * zone_scale_mul * ART_FACES * _facing,
+	var af := art_faces_override if art_faces_override != 0 else ART_FACES
+	sprite.scale = Vector2(GLOBAL_SCALE * zone_scale_mul * af * _facing,
 	                       GLOBAL_SCALE * zone_scale_mul)
 
 func _set_anim(key: String) -> void:

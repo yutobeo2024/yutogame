@@ -147,11 +147,107 @@ Hạ xong: gục về dáng gục ban đầu, **biến mất thành sương đ�
 
 ---
 
-## 5 · Ải 2 — Đèo Borgo & Rừng Carpathian (sketch)
+## 4b · Đào sâu Cảnh 2 Ải 1 — Đường Làng (đã dựng, bổ sung chiều sâu)
 
-Lên đèo trong bão tuyết. Sói nhiễm độc săn theo bầy. Boss: **Sói Trắng Khổng Lồ** — linh thú canh giữ con đường, mắt đỏ, hơi thở băng giá.
+> Hiện trạng code (`scripts/levels/lang_bien_ai.gd`, zone `ZONE_STREET`, x 700–1500): hành lang đi ngang với dân làng nhiễm + dơi, Sanctuary đầu tiên (x≈760), nhật ký #2 trên bệ cao (x≈820, y 168). Đủ chức năng nhưng còn "trống" về kể chuyện. Bổ sung dưới đây *không phá* khung zone hiện có.
 
-Tìm thấy xác đoàn truyền giáo. Một sống sót đưa cho Lữ Hành **cuốn nhật ký của Jonathan Harker** (NPC Stoker, công khai) — bằng chứng đầu tiên rằng Dracula vẫn ở lâu đài.
+- **Nhánh phụ ngắn — "Căn nhà còn đèn sáng"**: một cửa sổ rỉ ánh hổ phách bệnh hoạn (đã có lantern flicker). Một bệ dẫn lên gác xép → **nhật ký phụ + túi Ichor**. Thưởng khám phá, không bắt buộc. Tái dùng `_platform()` + `journal_page`.
+- **NPC sống sót đầu tiên — "Bà lão cài cửa"**: nép trong khung cửa, *không* tấn công. Đây là NPC sống **đầu tiên** người chơi gặp → dạy cơ chế phản ứng theo Huyết Nhiễm:
+  - Huyết Nhiễm **thấp**: hé cửa, lẩm bẩm cảnh báo về quảng trường, *gợi ý* boss ("Đừng nhìn vào mắt nó… nó vẫn cười như trưởng làng ngày xưa").
+  - Huyết Nhiễm **cao**: sập cửa, cài then; nếu lại gần, tiếng nức nở sau cánh cửa. Người chơi *có thể* phá cửa giết (tăng Huyết Nhiễm mạnh) — gieo hạt cho lựa chọn NPC ở Ải 2.
+  - Là **lần dạy chơi đầu tiên** của trục "NPC sống thì sợ" (§8) — đặt nền trước khi NPC trao-nhật-ký-Harker ở Ải 2 trở thành điểm phân nhánh thật.
+- **Kể chuyện môi trường**: giếng nước (`prop_well`) đặt giữa đường, **viền đỏ gỉ** — đây chính là cái giếng nói trong nhật ký #2. Đứng gần → tiếng nhỏ giọt + thì thầm rất khẽ (SFX). Liên kết chữ ↔ không gian.
+- **Nhịp combat**: đặt 1 đợt "đông nhẹ" (2 dân làng + 1 dơi cùng lúc) ngay trước Sanctuary — bản xem trước thu nhỏ của thử thách-đám-đông sẽ nở rộ ở Ải 2.
+
+> Mục tiêu: biến Đường Làng từ "hành lang nối" thành nơi *gặp người sống đầu tiên* và *thấy bằng chứng* trùng khớp với nhật ký — củng cố tông cô độc & cơ chế Huyết Nhiễm trước khi sang ải mới.
+
+---
+
+## 5 · Ải 2 — "Đèo Huyết Tuyết" (Đèo Borgo & Rừng Carpathian)
+
+> Ải thứ hai. Sau khi ngôi làng trút hơi thở cuối, Lữ Hành men theo con đèo **Borgo** lên dãy **Carpathian** — ba ngày đường về phía bắc tới lâu đài. Tuyết đầu mùa đã rơi, nhưng tuyết ở đây *không còn trắng*: từng mảng ngả hồng nơi Huyết Nhiễm thấm qua. Đây là ải dạy người chơi **sinh tồn giữa môi trường thù địch và kẻ thù bầy đàn**, đối lập với combat 1-1 của Ải 1.
+
+### 5.0 · Tương phản thiết kế với Ải 1
+
+| Trục | Ải 1 (Làng) | Ải 2 (Đèo/Rừng) |
+|---|---|---|
+| Bảng màu | Đen + hổ phách/đỏ ấm | **Trắng-xanh lạnh**, đỏ huyết là điểm nhấn duy nhất |
+| Bố cục | Đi ngang, phẳng | **Leo dốc** (vertical), vực sâu bên cạnh |
+| Đe doạ | Đơn lẻ, lừ đừ | **Bầy đàn phối hợp**, nhanh, bao vây |
+| Tầm nhìn | Rõ | **Bão tuyết che khuất** theo đợt |
+| Boss | To, chậm, đơn (dạy đọc telegraph) | Nhanh, cơ động, gọi quân (kiểm tra xử lý đám đông) |
+
+### 5.1 · Cơ chế mới (4 "hook" của ải)
+
+1. **Bão tuyết theo đợt (blizzard pulse)** — chu kỳ ~12–18s: gió rít, **whiteout** che tầm nhìn, **gió đẩy ngang** nhẹ player. Trong whiteout, **mắt đỏ của quái vẫn sáng** → tầm nhìn trở thành cơ chế đọc telegraph. Kỹ thuật: lớp shader trắng theo pattern của `corruption_veil` (vignette + nhịp), một biến cường độ chạy theo chu kỳ.
+2. **Bầy sói phối hợp (pack AI)** — sói không lao lẻ: 1 con *vờn* trước mặt, 1–2 con *tạt sườn/sau lưng*; có **tru triệu hồi** (telegraph ~1.5s) gọi thêm 1–2 con. Dạy dùng *không gian* + *parry phản công* thay vì cắm đầu combo.
+3. **Leo dốc + băng trơn / bệ gãy** — bố cục dọc; vài bệ là **băng** (giữ đà trượt) hoặc **rơi sau 0.5s đứng lên** → ép di chuyển liên tục, hợp combat tốc độ.
+4. **Mở khoá di chuyển (gating Metroidvania)** — Ải 2 mở **hai** năng lực băng vực, mỗi cái giải một loại chướng ngại khác nhau (đặt nền vòng-lại-khu-cũ cho các ải sau):
+   - **Hóa Dơi** *(hoàn thiện — đang `✗` trong task.md)*: dash-lượn ngắn hóa dơi băng **khe ngang** rộng + né đòn. Tăng Huyết Nhiễm khi dùng (theo bảng §3: +8) → năng lực "hắc ám", có giá.
+   - **Móc Đu** *(thêm mới — planned FR-2.2)*: bắn móc lên **mấu đá/cành cao** kéo người lên bệ trên — vượt **chướng ngại dọc**. Kỹ thuật con người, *không* tăng Huyết Nhiễm.
+   - Hai cái bù nhau: Hóa Dơi cho khe ngang/né, Móc Đu cho leo cao — Cảnh 2 đặt mỗi loại một gate để dạy riêng từng năng lực.
+
+### 5.2 · Cảnh 1 — Cửa Rừng (Treeline) · `ZONE_TREELINE`
+
+Nối thẳng outro Ải 1. Tuyết rơi nhẹ, làng khuất sau lưng. Bên đường: **một xe ngựa truyền giáo bị lật, cháy dở**, vết máu kéo lê vào rừng — gieo điềm cho Cảnh 3.
+
+- **Dạy quái mới**: đúng **1 con Sói Nhiễm Độc đơn lẻ** (như villager-intro trong nhà ở Ải 1 — không hồi sinh) → dạy đọc telegraph *lunge* và *parry*.
+- Backdrop: bìa rừng thông phủ tuyết, trăng đỏ lọc qua cành.
+
+*Nhịp*: trống lặng → tiếng tru xa vọng lại → con sói đầu tiên hiện ra trong tuyết.
+
+### 5.3 · Cảnh 2 — Đường Đèo Trong Bão (The Pass) · `ZONE_PASS`
+
+Phần **leo dốc chính** của ải. Bệ đá + bệ băng men theo vách, **vực sâu** bên trái (ngã = mất máu/đẩy về bệ trước, không chết tức thì để giữ tông ít trừng phạt — theo Phương án A).
+
+- **Bão tuyết theo đợt** bật ở đây (hook #1).
+- **Bầy sói săn** (2–3 con phối hợp) tại 2–3 "ổ" — hook #2 thể hiện rõ nhất.
+- **Sanctuary #2** (`sanctuary.tscn`, id `sanctuary_pass`): một **tháp canh đá bỏ hoang** nép vào vách — lưu/hồi/thanh tẩy/nâng cấp.
+- **Hai gate năng lực di chuyển** (hook #4): một **khe ngang rộng** dạy **Hóa Dơi** (lượn qua), một **vách dựng đứng** có mấu đá dạy **Móc Đu** (kéo lên). Trước khi mở khoá thì không qua được → nhánh phụ khoá tạm (chất Metroidvania). Tìm/mở khoá năng lực có thể đặt ngay trước mỗi gate (vật phẩm cốt truyện) hoặc mua tại Sanctuary #2.
+
+*Nhịp*: căng nhất ải — vừa leo, vừa né gió whiteout, vừa chống bầy.
+
+### 5.4 · Cảnh 3 — Trại Đoàn Truyền Giáo (The Massacre) · `ZONE_CAMP`
+
+Nhịp **lặng kể chuyện** (đối ứng với Nghĩa Địa Ải 1, nhưng đậm bi kịch *người thật* thay vì xác sống).
+
+- Trại bị xé nát: lều rách, máu đông trên tuyết, **xác đoàn truyền giáo**, cây thánh giá gãy cắm xuống đất.
+- **Ít/không quái thường** — để người chơi *đọc hiện trường*.
+- **NPC: Người Truyền Giáo Sống Sót** (hấp hối, nép sau xe đổ) — **điểm phân nhánh ending bí mật**:
+  - Huyết Nhiễm **thấp** → tin tưởng, **trao nhật ký Jonathan Harker** (bằng chứng đầu tiên Dracula còn sống), thì thào về "con quái trắng canh hẻm". Tha anh ta = đếm vào điều kiện *không-giết-NPC* của ending Huyết Mạch Đứt Đoạn.
+  - Huyết Nhiễm **cao** → khiếp sợ mắt đỏ của Lữ Hành, *vẫn* run rẩy chìa nhật ký rồi tắt thở vì sợ; người chơi có thể giết sớm (Huyết Nhiễm tăng mạnh) hoặc kiềm chế. **Dù NPC chết theo cách nào, nhật ký Harker vẫn rơi ra để nhặt** — không khoá ending bí mật sớm (theo triết lý "ít trừng phạt" của GDD); cái mất khi giết là *điều kiện không-giết-NPC*, không phải bằng chứng cốt truyện.
+
+*Nhịp*: rợn người, ám ảnh "điều gì đã xảy ra ở đây trước khi ta tới".
+
+### 5.5 · Cảnh 4 — Hẻm Sói / Sào Huyệt (The Den) · `ZONE_DEN` · Boss
+
+Hẻm núi hẹp ngập xương thú. **Cổng sương đỏ đóng sau lưng** (tái dùng nguyên `_build_boss_gate` + `_boss_intro_cinematic`). Giữa hẻm, **một đụn tuyết khẽ phập phồng** — rồi đứng dậy.
+
+#### Boss: **SÓI TRẮNG KHỔNG LỒ** (*The Pale Warg*)
+
+> Linh thú canh con đường lên lâu đài — *"con của màn đêm"* (children of the night — câu thoại công khai trong tiểu thuyết Stoker). Lông trắng ánh xanh, mắt đỏ rực, hơi thở băng giá; một vệt huyết loang trên ức đánh dấu nó đã nhiễm.
+
+- **Cinematic thức tỉnh**: đụn tuyết → sói vươn vai đứng dậy → **tru dài** (whiteout phủ kín màn rồi tan) → vào trận.
+- **Pha 1**: lunge xuyên màn, **vồ (pounce)** từ vách cao, quật đuôi. Telegraph rõ. **Parry hoàn hảo** phá đòn vồ (dạy lại bài học "kỹ thuật con người").
+- **Pha 2 (≤50% máu)**: gầm → **bão tuyết dày đặc đột ngột** (whiteout mạnh + đẩy gió) → **hơi thở băng** (cone, để lại **vũng băng trơn** trên sàn) → **tru triệu hồi 2 sói thường** một lần. Đây là điểm 3 hook (bão tuyết + bầy + băng trơn) hội tụ thành thử thách đỉnh ải.
+- Hạ xong: gục thành tuyết tan + **sương đỏ**; cổng mở; lộ đường lên **tường thành lâu đài** (Ải 3).
+
+**Outro**: *"Con quái trắng tan vào tuyết. Trong tay Lữ Hành, nhật ký của Harker còn ấm. Lâu đài đã hiện ra trên đỉnh đèo — không còn là lời đồn."*
+
+### 5.6 · Quái & nhật ký
+
+- **Sói Nhiễm Độc** *(mới)* — kế thừa khung state `villager.gd` (windup→strike→recover) + thêm hành vi bầy (vờn/tạt sườn/tru triệu hồi).
+- **Quạ / Ma trơi** *(reskin `bat.gd`)* — tái dùng gần như nguyên, đổi sprite (quạ đen hoặc đốm xanh ma trơi), giữ bay-bổ-nhào. Rẻ công.
+- **Nhật ký #4–6** (đặt như Ải 1: 1 trang trên bệ cao thưởng khám phá):
+  - `JOURNAL_PASS_1` — *"Tiếng Tru Đêm Đầu"*: thợ săn đi trước, không trở về.
+  - `JOURNAL_PASS_2` — *"Tuyết Không Còn Trắng"*: người truyền giáo viết khi tuyết bắt đầu ngả hồng.
+  - `JOURNAL_HARKER` — *Trích nhật ký Jonathan Harker*: bằng chứng đầu tiên Dracula vẫn ngự trong lâu đài (do NPC Cảnh 3 trao, không nhặt ngoài map).
+
+### 5.7 · Quyết định đã chốt ✅
+
+- **Hook #4 mở khoá**: **CẢ HAI** — hoàn thiện **Hóa Dơi** (lượn khe ngang, +Huyết Nhiễm) **và** thêm **Móc Đu** (leo cao, kỹ thuật con người, không +Huyết Nhiễm). Cảnh 2 đặt một gate cho mỗi năng lực (§5.3).
+- **Nhật ký Harker**: **vẫn rơi ra để nhặt** dù NPC chết theo cách nào → không khoá ending bí mật sớm. Giết NPC chỉ mất điều kiện *không-giết-NPC*, không mất bằng chứng cốt truyện (§5.4).
+- **Trạng thái "đóng băng"**: **không** thêm ở Ải 2 — bão tuyết giữ thuần về tầm nhìn + đẩy gió. Để dành debuff đóng băng cho ải sâu hơn.
 
 ---
 
@@ -200,9 +296,10 @@ Lữ Hành ăn trọn Huyết Nhiễm để hạ Dracula bằng chính sức c�
 - **GDD chính**: [CRIMSON_VEIL_Game_Design_Document.md](../CRIMSON_VEIL_Game_Design_Document.md)
 - **Task & lộ trình**: [task.md](../task.md)
 - **Prompt art**: [CRIMSON_VEIL_Art_Prompts.docx](CRIMSON_VEIL_Art_Prompts.docx)
-- **Nhật ký nội dung**: localization keys `JOURNAL_LANG_1/2/3_TITLE/BODY` trong [localization/strings.csv](../localization/strings.csv)
+- **Nhật ký nội dung**: localization keys `JOURNAL_LANG_1/2/3_TITLE/BODY` (Ải 1) trong [localization/strings.csv](../localization/strings.csv)
 - **Cutscene Ải 1**: localization keys `CUT_AI1_INTRO_1..3`, `CUT_AI1_OUTRO_1..2`
+- **Key dự kiến Ải 2** *(chưa thêm vào CSV)*: zone `ZONE_TREELINE / ZONE_PASS / ZONE_CAMP / ZONE_DEN`; cutscene `CUT_AI2_INTRO_1..3`, `CUT_AI2_OUTRO_1..2`; nhật ký `JOURNAL_PASS_1/2_TITLE/BODY`, `JOURNAL_HARKER_TITLE/BODY`; boss `BOSS_PALE_WARG`; NPC `NPC_SURVIVOR_*` (nhánh theo Huyết Nhiễm)
 
 ---
 
-*Cập nhật theo từng ải. Cốt truyện chính (Ải 1) đã chốt; Ải 2–6 còn là sketch — sẽ chi tiết khi tới sản xuất.*
+*Cập nhật theo từng ải. Cốt truyện chính (Ải 1) đã chốt & dựng; **Ải 2 "Đèo Huyết Tuyết" đã có thiết kế chi tiết (§5)** — chờ chốt 3 quyết định ở §5.7 trước khi vào sản xuất. Ải 3–6 còn là sketch (§6).*

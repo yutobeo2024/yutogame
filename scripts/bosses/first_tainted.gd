@@ -54,6 +54,9 @@ const POSES_JSON := "res://assets/sprites/bosses/first_tainted/first_tainted_pos
 const GLOBAL_SCALE := 0.144                 ## 2× player — to gấp đôi, áp đảo (xem docs/SCALE_RULES.md)
 var zone_scale_mul := 1.5                   ## set bởi level _update_zone (broadcast). Default arena.
 const ART_FACES := -1                       ## art vẽ quay TRÁI → đảo chiều lật
+## Override cho biến thể boss khác (vd Sói Trắng Ải 2): rỗng/0 = giữ Ải 1.
+@export var poses_json_path: String = ""
+@export var art_faces_override: int = 0
 const INTRO_DUR := 3.0                       ## chuỗi thức tỉnh: gục → trỗi dậy → gầm
 var _anims := {}
 var _anim_key := ""
@@ -97,6 +100,8 @@ func engage() -> void:
 	_state = S.INTRO
 	_t = INTRO_DUR                           # gục → trỗi dậy → gầm
 	_shake = 0.4
+	AudioManager.play_sfx_path("res://assets/audio/sfx/boss_roar.ogg")
+	AudioManager.play_music_path("res://assets/audio/music/boss_first_tainted.ogg", -4.0)
 	engaged.emit(data.display_key if data else "BOSS_FIRST_TAINTED")
 	life_changed.emit(_health, _max_hp())
 	phase_changed.emit(_phase)
@@ -365,6 +370,8 @@ func _die() -> void:
 	_set_box(shock_box, shock_shape, false)
 	tele_marker.visible = false
 	$CollisionShape2D.set_deferred("disabled", true)
+	AudioManager.play_sfx_path("res://assets/audio/sfx/boss_death.ogg")
+	AudioManager.play_music_path("res://assets/audio/music/lang_bien_ai.ogg", -8.0)
 	# Cờ cốt truyện ⇒ boss không hồi sinh; phần thưởng Ichor; báo level mở đường tắt.
 	SaveManager.current.get("story_flags", {})[String(story_flag)] = true
 	SaveManager.current["ichor"] = int(SaveManager.current.get("ichor", 0)) + (data.ichor_drop if data else 120)
@@ -412,9 +419,10 @@ func _face_player() -> void:
 
 # ---------------------------------------------------------------- visual
 func _load_anims() -> void:
-	if not FileAccess.file_exists(POSES_JSON):
+	var jp := poses_json_path if poses_json_path != "" else POSES_JSON
+	if not FileAccess.file_exists(jp):
 		return
-	var d: Variant = JSON.parse_string(FileAccess.get_file_as_string(POSES_JSON))
+	var d: Variant = JSON.parse_string(FileAccess.get_file_as_string(jp))
 	if typeof(d) != TYPE_DICTIONARY:
 		return
 	sprite.centered = false
@@ -474,7 +482,8 @@ func _update_visual(delta: float) -> void:
 	# Hướng + rung lắc (giậm đất / đổi pha). Art quay trái → đảo chiều.
 	var shx := (randf() - 0.5) * _shake * 8.0
 	# Scale theo zone — boss giữ tỉ lệ 2× player ở mọi zone (xem docs/SCALE_RULES.md).
-	sprite.scale = Vector2(GLOBAL_SCALE * zone_scale_mul * ART_FACES * _facing,
+	var af := art_faces_override if art_faces_override != 0 else ART_FACES
+	sprite.scale = Vector2(GLOBAL_SCALE * zone_scale_mul * af * _facing,
 	                       GLOBAL_SCALE * zone_scale_mul)
 	sprite.position.x = shx
 	tele_marker.position = Vector2(46.0 * _facing, -18.0)

@@ -114,7 +114,7 @@
 ## GĐ 6 — Sản xuất chính
 
 ### 6.1. Màn chơi & boss (FR-6, §6 PRD)
-- [ ] Ải 2 — Đèo Borgo & Rừng Carpathian + boss Sói Trắng Khổng Lồ
+- [~] Ải 2 — "Đèo Huyết Tuyết" (Đèo Borgo & Rừng Carpathian) + boss Sói Trắng Khổng Lồ — **thiết kế chốt** (STORY.md §5) + **PROTOTYPE dựng** (`scenes/levels/deo_huyet_tuyet.tscn`): 4 cảnh (zone), 2 gate di chuyển, Sanctuary, NPC sống sót, cổng boss + cinematic, cutscene/nhật ký song ngữ. *Art + sprite sói/boss riêng + shader bão tuyết + pack AI: chưa (đang placeholder villager/bat/first_tainted).*
 - [ ] Ải 3 — Tường Thành Lâu Đài + boss Renfield
 - [ ] Ải 4 — Hầm Mộ & Nội Điện + boss Cô Dâu Thứ Nhất
 - [ ] Ải 5 — Thánh Đường Ba Cô Dâu + song đấu Hai Cô Dâu
@@ -125,7 +125,7 @@
 - [ ] Tiền tệ Ichor + nâng cấp tại Sanctuary
 - [ ] Cây kỹ năng 3 nhánh: Thợ Săn / Huyết Tộc / Sinh Tồn
 - [ ] Nâng cấp vũ khí từng cấp + hệ rune
-- [ ] Mở khóa di chuyển: lướt-xuyên, móc đu (FR-2.2 — gating Metroidvania)
+- [~] Mở khóa di chuyển: lướt-xuyên, móc đu (FR-2.2 — gating Metroidvania) — **Ải 2 gate cả Hóa Dơi (khe ngang) + Móc Đu (alcove cao)**; prototype gate qua relic+cờ `ability_bat_form`/`ability_grapple` (player đã có sẵn skill V/G)
 
 ### 6.3. Cốt truyện & 3 ending (FR-6)
 - [ ] Toàn bộ nhật ký thu thập + bộ sưu tập trong menu

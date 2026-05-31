@@ -19,3 +19,11 @@ builds/
 .DS_Store
 Thumbs.db
 .vscode/
+
+# Python (tools/ art pipeline)
+__pycache__/
+*.pyc
+
+# Nano Banana local cache / scratch
+assets/concept/ui/images.db
+assets/concept/ui/temp_images/

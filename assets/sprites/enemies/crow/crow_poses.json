@@ -1,0 +1,43 @@
+{
+	"poses": {
+		"fly": {
+			"fps": 12.0,
+			"loop": true,
+			"frames": [
+				{
+					"file": "res://assets/sprites/enemies/crow/fly_0.png",
+					"ax": 357.5,
+					"ay": 300.0,
+					"h": 600.0,
+					"w": 715.0
+				}
+			]
+		},
+		"swoop": {
+			"fps": 10.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/enemies/crow/swoop_0.png",
+					"ax": 370.5,
+					"ay": 300.0,
+					"h": 600.0,
+					"w": 741.0
+				}
+			]
+		},
+		"death": {
+			"fps": 6.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/enemies/crow/death_0.png",
+					"ax": 328.0,
+					"ay": 300.0,
+					"h": 600.0,
+					"w": 656.0
+				}
+			]
+		}
+	}
+}
