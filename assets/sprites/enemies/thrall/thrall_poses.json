@@ -1,0 +1,69 @@
+{
+	"poses": {
+		"idle": {
+			"fps": 3.0,
+			"loop": true,
+			"frames": [
+				{
+					"file": "res://assets/sprites/enemies/thrall/idle_0.png",
+					"ax": 184.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 369.0
+				}
+			]
+		},
+		"walk": {
+			"fps": 7.0,
+			"loop": true,
+			"frames": [
+				{
+					"file": "res://assets/sprites/enemies/thrall/walk_0.png",
+					"ax": 229.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 458.0
+				}
+			]
+		},
+		"windup": {
+			"fps": 1.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/enemies/thrall/windup_0.png",
+					"ax": 179.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 358.0
+				}
+			]
+		},
+		"strike": {
+			"fps": 10.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/enemies/thrall/strike_0.png",
+					"ax": 247.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 495.0
+				}
+			]
+		},
+		"death": {
+			"fps": 6.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/enemies/thrall/death_0.png",
+					"ax": 283.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 567.0
+				}
+			]
+		}
+	}
+}

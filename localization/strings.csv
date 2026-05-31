@@ -87,3 +87,22 @@ NPC_SURVIVOR_NAME,The Dying Missionary,Người Truyền Giáo Hấp Hối
 NPC_SURVIVOR_LOW,"You — your eyes are still your own. Take this, the Harker journal; we carried it to prove he lives. Beware the white beast in the gorge… it does not bleed like the others.","Ngươi… mắt ngươi vẫn còn là của ngươi. Cầm lấy đi, nhật ký Harker; chúng tôi mang nó tới để chứng minh hắn còn sống. Coi chừng con quái trắng trong hẻm núi… nó không chảy máu như những thứ khác."
 NPC_SURVIVOR_HIGH,"Stay back — your eyes, they burn red like theirs… No. Take the journal, take it and go, only do not let me see that smile—","Tránh ra — mắt ngươi, cháy đỏ như lũ chúng nó… Không. Cầm lấy cuốn nhật ký, cầm rồi đi đi, chỉ xin đừng để ta thấy nụ cười ấy—"
 NPC_SURVIVOR_DEATH,The missionary goes still. The journal slips from his hand into the snow.,Người truyền giáo lặng đi. Cuốn nhật ký tuột khỏi tay ông, rơi xuống tuyết.
+ZONE_GATEHOUSE,The Gatehouse,Cổng Thành
+ZONE_RAMPARTS,The Ramparts,Tường Thành
+ZONE_CELLS,The Cells,Ngục Tối
+ZONE_BELFRY,The Belfry,Tháp Chuông
+CUT_AI3_INTRO_1,"The pass ends. Dracula's castle rises black against the storm, and a broken bridge is the only way across.","Con đèo chấm dứt. Lâu đài Dracula dựng đen kịt giữa cơn bão, và cây cầu gãy là lối duy nhất băng qua."
+CUT_AI3_INTRO_2,"Rain hammers the ramparts. The statues on the walls are watching — and some of them are not stone.","Mưa quật lên tường thành. Những pho tượng trên thành lũy đang dõi theo — và vài trong số đó không phải là đá."
+CUT_AI3_INTRO_3,"Somewhere below, a voice giggles in the dark: 'The Master is at hand… the Master is coming.'","Đâu đó bên dưới, một giọng cười khúc khích trong bóng tối: 'Chủ Nhân đã cận kề… Chủ Nhân đang tới.'"
+CUT_AI3_OUTRO_1,"The laughter chokes off, and the swarm dissolves into red mist soaking into the stone.","Tiếng cười tắt lịm, và bầy bọ rã thành sương đỏ thấm vào lòng đá."
+CUT_AI3_OUTRO_2,"Seward's journal lies open in your hand. 'The Master' was no madman's dream. Below the tower, the crypt waits — and the Brides are stirring.","Nhật ký của Seward mở ra trong tay ngươi. 'Chủ Nhân' không phải giấc mơ của kẻ điên. Dưới chân tháp, hầm mộ đang chờ — và ba Cô Dâu đang trở mình."
+JOURNAL_WALL_1_TITLE,The Last Sentry,Lính Gác Cuối Cùng
+JOURNAL_WALL_1_BODY,"I was the last man at the wall when the others fled. On the third night the stones began to breathe — I swear it, the whole rampart drew breath. I will not be here for the fourth.","Tôi là người cuối ở lại trên tường khi những kẻ khác bỏ chạy. Đêm thứ ba, đá bắt đầu thở — tôi thề, cả thành lũy hít vào một hơi. Tôi sẽ không còn ở đây đến đêm thứ tư."
+JOURNAL_WALL_2_TITLE,The Fly-Eater,Kẻ Ăn Ruồi
+JOURNAL_WALL_2_BODY,"They keep one in the cells who eats the living — flies, then spiders, then sparrows, swallowing their small lives to hoard the strength. He says the Master taught him. He says we will all learn.","Chúng nhốt dưới ngục một kẻ ăn sống sinh vật — ruồi, rồi nhện, rồi chim sẻ, nuốt những sinh mạng bé nhỏ ấy để gom góp sức lực. Hắn bảo Chủ Nhân đã dạy hắn. Hắn bảo rồi tất cả chúng ta sẽ học được."
+JOURNAL_SEWARD_TITLE,From the Diary of Dr. Seward,Trích Nhật Ký Bác Sĩ Seward
+JOURNAL_SEWARD_BODY,"My patient's mania of devouring life grows methodical, almost reverent. He speaks endlessly of a coming Master to whom he offers worship. I had thought it delusion. God help me, after the wall, I no longer think it is.","Cơn cuồng nuốt-sinh-mạng của bệnh nhân tôi ngày càng có phương pháp, gần như sùng kính. Hắn nói không ngớt về một Chủ Nhân sắp tới mà hắn tôn thờ. Tôi từng cho đó là hoang tưởng. Lạy Chúa, sau những gì xảy ra trên tường thành, tôi không còn nghĩ vậy nữa."
+BOSS_RENFIELD,Renfield,Renfield
+NPC_PRISONER_LOW,"You're not one of them — your eyes are still clear. Here, a page from the doctor's diary; it tells what the fly-eater truly is. He's up in the belfry now… praying to his Master.","Ngươi không phải lũ chúng — mắt ngươi vẫn còn trong. Đây, một trang nhật ký của bác sĩ; nó nói rõ kẻ-ăn-ruồi thật sự là gì. Hắn đang ở trên tháp chuông… cầu nguyện với Chủ Nhân của hắn."
+NPC_PRISONER_HIGH,"No — not you too, those red eyes… stay away! Take the page, take it, but don't— don't smile at me like he does—","Không — cả ngươi nữa sao, đôi mắt đỏ ấy… tránh xa ta ra! Cầm lấy trang giấy, cầm đi, nhưng đừng— đừng cười với ta như hắn vẫn cười—"
+NPC_PRISONER_DEATH,The prisoner slumps against the bars. The diary page flutters to the floor at your feet.,Người tù gục xuống song sắt. Trang nhật ký bay phất phơ rơi xuống nền, ngay dưới chân ngươi.

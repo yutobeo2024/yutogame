@@ -1,0 +1,186 @@
+[
+  {
+    "_tier": "1 — Backgrounds (4 zone screens)",
+    "path": "assets/concept/environment/env_bg_gatehouse.png",
+    "aspect": "16:9",
+    "prompt": "A 16:9 widescreen painterly matte-painting background for a 2D side-scroller, Gothic-horror dark fantasy set at a late-Victorian 1897 Carpathian castle inspired by Bram Stoker's Dracula. SCENE: the towering stone GATEHOUSE of Dracula's castle at night during a thunderstorm. A broken stone bridge crosses a black chasm toward a massive iron PORTCULLIS half-raised, rotted drawbridge chains, two empty statue plinths flanking the gate, rain slanting across the frame. Distant violet lightning silhouettes jagged castle spires behind. Palette: void-black and storm-grey castle stone, deep royal-violet/purple shadows, vivid crimson blood-red accents, rare warm amber torch glow as the only warm light. Strong layered depth, LEFT third quieter for readability. Painterly digital brushwork, volumetric rain and mist, subtle film grain. NO text, NO logo, NO watermark, NO UI, NO characters, NO frame border. NOT pixel art, NOT photoreal, NOT Castlevania, NOT a movie still."
+  },
+  {
+    "_tier": "1 — Backgrounds",
+    "path": "assets/concept/environment/env_bg_ramparts.png",
+    "aspect": "16:9",
+    "prompt": "A 16:9 widescreen painterly matte-painting background for a 2D side-scroller, Gothic-horror dark fantasy, late-Victorian 1897 Dracula castle inspired by Bram Stoker. SCENE: the windswept castle RAMPARTS / battlements high on the walls during a violet thunderstorm, crenellated stone parapet running across, a tall round tower rising on the right, a dizzying drop into storm-dark void on the left, a couple of guttering amber wall torches in iron sconces. A jagged fork of violet-white LIGHTNING splits the black sky behind the towers. Palette: void-black and storm-grey stone, deep royal-violet/purple shadows, vivid crimson blood-red accents, rare warm amber torchlight. Exposed, vertiginous, oppressive. Painterly brushwork, driving rain, volumetric mist, subtle film grain. NO text, NO logo, NO watermark, NO UI, NO characters, NO frame border. NOT pixel art, NOT photoreal, NOT Castlevania."
+  },
+  {
+    "_tier": "1 — Backgrounds",
+    "path": "assets/concept/environment/env_bg_cells.png",
+    "aspect": "16:9",
+    "prompt": "A 16:9 widescreen painterly matte-painting background for a 2D side-scroller, Gothic-horror dark fantasy, late-Victorian 1897 Dracula castle dungeon inspired by Bram Stoker. SCENE: a grim underground row of stone prison CELLS lit by one dim amber torch, rusted iron bars and an open cell door, filthy straw, walls covered in scratched mad scrawls, rows of small glass JARS containing flies and spiders on a shelf, chains and a tipped bucket. Claustrophobic, mad, haunting — the player should feel dread of what lived here. Palette: void-black and damp storm-grey stone, deep royal-violet shadow, dark crimson bloodstain accents, a single warm amber torch glow. Painterly brushwork, volumetric gloom, subtle film grain. Tasteful gothic dread, NOT gore-explicit. NO text, NO logo, NO watermark, NO UI, NO living characters, NO frame border. NOT pixel art, NOT photoreal, NOT Castlevania."
+  },
+  {
+    "_tier": "1 — Backgrounds",
+    "path": "assets/concept/environment/env_bg_belfry.png",
+    "aspect": "16:9",
+    "prompt": "A 16:9 widescreen painterly matte-painting background for a 2D side-scroller boss arena, Gothic-horror dark fantasy, late-Victorian 1897 Dracula castle inspired by Bram Stoker. SCENE: the top chamber of a castle BELL TOWER (belfry) at night, a huge cracked bronze bell hanging above draped in thick cobwebs and crawling insects, broken wooden beams, arched stone windows with violet lightning flashing through, a choke of crimson red mist sealing the stair entrance behind. An enclosed arena feel. Palette: void-black and storm-grey stone, deep royal-violet shadows, vivid crimson blood-red accents (mist, insect sheen), rare amber light. Ominous, vertical, infested. Painterly brushwork, volumetric mist, subtle film grain. NO text, NO logo, NO watermark, NO UI, NO characters, NO frame border. NOT pixel art, NOT photoreal, NOT Castlevania."
+  },
+
+  {
+    "_tier": "3 — Tileset, props, sanctuary",
+    "path": "assets/concept/environment/env_tileset_castle.png",
+    "aspect": "1:1",
+    "prompt": "A clean 2D platformer TILESET sheet laid out on a grid, on a plain flat background for easy cutout. Late-Victorian Gothic CASTLE-STONE theme. Include: cut granite block ground tiles (top, middle, corner, edge variants), crenellated parapet/battlement top pieces, smooth flagstone floor, cracked/ruined stone variants, and a mossy damp dungeon-brick variant. Cohesive painterly pixel-HD style, palette of void-black and storm-grey stone with deep royal-violet shadow and faint crimson grime, consistent upper-left lighting. Crisp readable tiles. NO text, NO UI, NO characters, NO watermark, NO frame border."
+  },
+  {
+    "_tier": "3 — Tileset, props, sanctuary",
+    "path": "assets/concept/environment/env_props_castle.png",
+    "aspect": "4:3",
+    "prompt": "A sheet of separated 2D game PROP sprites for a Gothic castle level, arranged in a clean 2 rows by 4 columns grid on a plain flat background for easy cutout, each prop isolated with clear spacing, no overlap. Props: (1) a lit iron TORCH brazier on a stand with warm amber flame, (2) a broken winged stone GARGOYLE statue toppled, (3) a section of rusted iron PORTCULLIS / prison bars, (4) a stout wooden crate, (5) a tattered hanging royal-violet BANNER, (6) a cracked bronze BELL, (7) an iron-bound barrel, (8) a pile of skulls and bones. Painterly pixel-HD, palette of void-black and storm-grey stone, deep royal-violet, dark crimson bloodstain accents, one warm amber flame on the torch. Consistent upper-left lighting, no baked ground shadow. NO text, NO UI, NO characters, NO watermark, NO frame border."
+  },
+  {
+    "_tier": "3 — Tileset, props, sanctuary",
+    "path": "assets/concept/environment/env_sanctuary_rampart.png",
+    "aspect": "1:1",
+    "prompt": "A single 2D game environment object: a SANCTUARY save-point shrine for a Gothic castle level, isolated on a plain flat background for easy cutout. A small arched stone CHAPEL NICHE set into a castle wall, holding a glowing crimson-and-gold ritual altar with lit red candles and a small iron cross, a tattered violet banner above, soft warm holy light spilling from the niche. Inviting, safe, sacred amid cold black stone. Painterly pixel-HD, void-black and storm-grey stone surroundings with a warm crimson-gold glowing accent at the altar, deep violet shadow. Upper-left lighting, no baked ground shadow. NO text, NO UI, NO characters, NO watermark, NO frame border."
+  },
+
+  {
+    "_tier": "4 — Boss: Renfield (kẻ hầu điên)",
+    "path": "assets/concept/bosses/renfield_dormant.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of the boss RENFIELD DORMANT: an emaciated middle-aged madman in a filthy torn 1897 asylum shirt, huddled and curled on the floor under a heap of rags, barely moving, insects crawling over him, a faint crimson glow under one bulging eye, a swollen hive-lump on his back. Original Bram Stoker character, NOT a film likeness. Isolated subject centered on a flat plain background for easy cutout, no baked ground shadow, faces RIGHT, painterly pixel-HD, dramatic upper-left lighting. Palette: void-black and storm-grey, deep royal-violet shadow, vivid crimson accents, sickly pale skin. NO text, NO UI, NO frame, NO watermark. NOT Castlevania, NOT a movie still."
+  },
+  {
+    "_tier": "4 — Boss: Renfield",
+    "path": "assets/concept/bosses/renfield_rise.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of the boss RENFIELD RISING: an emaciated madman in a filthy torn 1897 asylum shirt unfolding up off the floor, back arched, arms spreading wide, insects streaming up off his body, wild bulging ecstatic eyes glinting crimson, a swelling hive-host lump on his back, mouth smeared. Original Stoker character. Isolated subject centered on a flat plain background for easy cutout, no baked ground shadow, faces RIGHT, painterly pixel-HD, dynamic, dramatic upper-left lighting. Palette: void-black and storm-grey, deep royal-violet shadow, vivid crimson accents, pale skin. NO text, NO UI, NO frame. NOT Castlevania."
+  },
+  {
+    "_tier": "4 — Boss: Renfield",
+    "path": "assets/concept/bosses/renfield_idle.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of the boss RENFIELD IDLE: an emaciated madman in a filthy torn 1897 asylum shirt standing hunched and twitching, head tilted, gaunt clawing hands half-raised, insects crawling over pale skin, wild bulging crimson-glinting eyes, swollen hive-lump on his back. Original Stoker character. Isolated subject centered on a flat plain background for easy cutout, no baked ground shadow, faces RIGHT, painterly pixel-HD, dramatic upper-left lighting. Palette: void-black and storm-grey, deep royal-violet shadow, crimson accents, pale skin. NO text, NO UI, NO frame. NOT Castlevania."
+  },
+  {
+    "_tier": "4 — Boss: Renfield",
+    "path": "assets/concept/bosses/renfield_walk.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of the boss RENFIELD in a lurching shambling WALK, mid-stride, one gaunt arm dragging, body lopsided from the hive-lump on his back, filthy torn 1897 asylum shirt, wild crimson-glinting eyes, insects trailing. Original Stoker character. Isolated subject centered on a flat plain background for easy cutout, no baked ground shadow, faces RIGHT, painterly pixel-HD, dramatic upper-left lighting. Palette: void-black, storm-grey, royal-violet shadow, crimson accents, pale skin. NO text, NO UI, NO frame. NOT Castlevania."
+  },
+  {
+    "_tier": "4 — Boss: Renfield",
+    "path": "assets/concept/bosses/renfield_windup.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of the boss RENFIELD in an attack WIND-UP telegraph: crouching back and coiling, both gaunt arms drawn up and trembling, mouth gaping full of insects, hive-lump pulsing, wild crimson eyes flaring — a clear readable pre-attack pose. Filthy torn 1897 asylum shirt. Original Stoker character. Isolated subject centered on a flat plain background for easy cutout, no baked ground shadow, faces RIGHT, painterly pixel-HD, dramatic upper-left lighting. Palette: void-black, storm-grey, royal-violet, crimson accents, pale skin. NO text, NO UI, NO frame. NOT Castlevania."
+  },
+  {
+    "_tier": "4 — Boss: Renfield",
+    "path": "assets/concept/bosses/renfield_roar.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of the boss RENFIELD performing a SUMMON cry (roar): head thrown back, arms flung wide, a great upward burst of swarming insects and crimson mist erupting from his mouth and the hive-lump on his back, ecstatic wild crimson eyes. Filthy torn 1897 asylum shirt. Original Stoker character. Isolated subject centered on a flat plain background for easy cutout, no baked ground shadow, faces RIGHT, painterly pixel-HD, dramatic, upper-left lighting. Palette: void-black, storm-grey, royal-violet, vivid crimson accents, pale skin. NO text, NO UI, NO frame. NOT Castlevania."
+  },
+  {
+    "_tier": "4 — Boss: Renfield",
+    "path": "assets/concept/bosses/renfield_lunge.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of the boss RENFIELD LUNGING forward in a feral biting charge, body stretched low and horizontal, gaunt clawed hands reaching, jaws wide open smeared and full of insects, hive-lump trailing a swarm, wild crimson eyes blazing. Filthy torn 1897 asylum shirt. Original Stoker character. Isolated subject centered on a flat plain background for easy cutout, no baked ground shadow, faces RIGHT, painterly pixel-HD, dynamic motion, upper-left lighting. Palette: void-black, storm-grey, royal-violet, crimson accents, pale skin. NO text, NO UI, NO frame. NOT Castlevania."
+  },
+  {
+    "_tier": "4 — Boss: Renfield",
+    "path": "assets/concept/bosses/renfield_slam.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of the boss RENFIELD SLAMMING both gaunt fists down onto the ground, hunched over, a shock of insects and crimson mist bursting outward at his hands from the impact, hive-lump heaving, wild crimson eyes. Filthy torn 1897 asylum shirt. Original Stoker character. Isolated subject centered on a flat plain background for easy cutout, no baked ground shadow, faces RIGHT, painterly pixel-HD, dynamic, upper-left lighting. Palette: void-black, storm-grey, royal-violet, crimson accents, pale skin. NO text, NO UI, NO frame. NOT Castlevania."
+  },
+  {
+    "_tier": "4 — Boss: Renfield",
+    "path": "assets/concept/bosses/renfield_pound.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of the boss RENFIELD releasing a SWARM-BURST ground attack: arms spread low, a thick spreading carpet of insects and rats vomiting outward across the floor in front of him, crimson mist, hive-lump split open, ecstatic wild crimson eyes. Filthy torn 1897 asylum shirt. Original Stoker character. Isolated subject centered on a flat plain background for easy cutout, no baked ground shadow, faces RIGHT, painterly pixel-HD, dynamic, upper-left lighting. Palette: void-black, storm-grey, royal-violet, vivid crimson accents, pale skin. NO text, NO UI, NO frame. NOT Castlevania."
+  },
+  {
+    "_tier": "4 — Boss: Renfield",
+    "path": "assets/concept/bosses/renfield_enrage.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of the boss RENFIELD PHASE-2 ENRAGED / hive-host transformed: his back hive-lump split into a grotesque pulsing swarm-nest, body swollen and cracked leaking crimson, a roiling aura of insects swirling around him, arms grown longer and clawed, eyes burning intense red, ecstatic mad grin. Tattered remnants of a 1897 asylum shirt. Original Stoker character. Isolated subject centered on a flat plain background for easy cutout, no baked ground shadow, faces RIGHT, painterly pixel-HD, menacing, upper-left lighting. Palette: void-black, storm-grey, deep royal-violet, intensified vivid crimson, pale cracked skin. NO text, NO UI, NO frame. NOT Castlevania."
+  },
+  {
+    "_tier": "4 — Boss: Renfield",
+    "path": "assets/concept/bosses/renfield_death.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of the boss RENFIELD DEATH: collapsing forward onto his knees and crumpling, the swarm of insects dispersing off him into rising wisps of red mist, the hive-lump deflating, crimson eyes dimming to grey, a faint last mad smile. Filthy torn 1897 asylum shirt. Original Stoker character. Isolated subject centered on a flat plain background for easy cutout, no baked ground shadow, faces RIGHT, painterly pixel-HD, somber, upper-left lighting. Palette: void-black, storm-grey, royal-violet, fading crimson, pale skin. NO text, NO UI, NO frame. NOT Castlevania."
+  },
+
+  {
+    "_tier": "5 — Enemy: Gargoyle (Thạch Quái)",
+    "path": "assets/concept/enemies/gargoyle_perch.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of a GARGOYLE PERCHED and dormant: an animated stone castle guardian, a carved grotesque winged demon of dark violet-grey granite, cracked stone skin, bat-like stone wings folded tight, hunched crouched on a stone ledge like a statue, blank carved face, eyes dark and unlit (not yet awakened). Isolated subject centered on a flat plain background for easy cutout, no baked ground shadow, faces RIGHT, painterly pixel-HD, dramatic upper-left lighting. Palette: void-black and storm-grey stone, deep royal-violet, faint crimson. NO text, NO UI, NO frame. Original design, NOT Castlevania."
+  },
+  {
+    "_tier": "5 — Enemy: Gargoyle",
+    "path": "assets/concept/enemies/gargoyle_fly.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of a GARGOYLE FLYING / hovering, now awakened: an animated grotesque winged stone demon of dark violet-grey granite, cracked stone skin, bat-like stone wings spread and beating, two glowing crimson eyes, clawed stone limbs, snarling carved maw. Isolated subject centered on a flat plain background for easy cutout, no baked ground shadow, faces RIGHT, painterly pixel-HD, dramatic upper-left lighting. Palette: void-black and storm-grey stone, deep royal-violet, vivid crimson eye glow. NO text, NO UI, NO frame. Original design, NOT Castlevania."
+  },
+  {
+    "_tier": "5 — Enemy: Gargoyle",
+    "path": "assets/concept/enemies/gargoyle_swoop.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of a GARGOYLE DIVING / swooping down to attack, wings swept back, clawed stone limbs and snarling maw leading, body angled steeply downward, dark violet-grey granite cracked skin, glowing crimson eyes blazing, motion of falling rock. Isolated subject centered on a flat plain background for easy cutout, no baked ground shadow, faces RIGHT, painterly pixel-HD, dynamic, upper-left lighting. Palette: void-black and storm-grey stone, deep royal-violet, vivid crimson eyes. NO text, NO UI, NO frame. Original design, NOT Castlevania."
+  },
+  {
+    "_tier": "5 — Enemy: Gargoyle",
+    "path": "assets/concept/enemies/gargoyle_death.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of a GARGOYLE DESTROYED / dying: the stone guardian cracking and crumbling apart in mid-air, chunks of dark violet-grey granite breaking off, wings shattering, the crimson eye-glow going dark, a small puff of red mist and stone dust. Isolated subject centered on a flat plain background for easy cutout, no baked ground shadow, faces RIGHT, painterly pixel-HD, upper-left lighting. Palette: void-black and storm-grey stone, deep royal-violet, fading crimson. NO text, NO UI, NO frame. Original design, NOT Castlevania."
+  },
+
+  {
+    "_tier": "6 — Enemy thrall, NPC, VFX",
+    "path": "assets/concept/enemies/thrall_idle.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of a MADDENED PRISONER THRALL standing idle, hunched and swaying: a wretched ragged dungeon prisoner driven insane by tainted blood, filthy torn rags, shaven scabbed head, sunken crimson-glowing eyes, gaunt clawing hands, lurching posture. Isolated subject centered on a flat plain background for easy cutout, no baked ground shadow, faces RIGHT, painterly pixel-HD, dramatic upper-left lighting. Palette: void-black and storm-grey, deep royal-violet shadow, crimson eye accents, pale dirty skin. NO text, NO UI, NO frame. Original design, NOT Castlevania."
+  },
+  {
+    "_tier": "6 — Enemy thrall, NPC, VFX",
+    "path": "assets/concept/enemies/thrall_walk.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of a MADDENED PRISONER THRALL in a lurching WALK, mid-stride, arms hanging and reaching: filthy torn rags, shaven scabbed head, sunken crimson-glowing eyes, gaunt clawing hands. Isolated subject centered on a flat plain background for easy cutout, no baked ground shadow, faces RIGHT, painterly pixel-HD, upper-left lighting. Palette: void-black, storm-grey, royal-violet shadow, crimson eye accents, pale dirty skin. NO text, NO UI, NO frame. Original design, NOT Castlevania."
+  },
+  {
+    "_tier": "6 — Enemy thrall, NPC, VFX",
+    "path": "assets/concept/enemies/thrall_windup.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of a MADDENED PRISONER THRALL in an attack WIND-UP telegraph: rearing back, both gaunt clawed hands raised high to strike, mouth open in a silent scream, weight loaded — clear readable pre-attack pose. Filthy torn rags, shaven scabbed head, sunken crimson-glowing eyes. Isolated subject centered on a flat plain background for easy cutout, no baked ground shadow, faces RIGHT, painterly pixel-HD, upper-left lighting. Palette: void-black, storm-grey, royal-violet, crimson eye accents, pale dirty skin. NO text, NO UI, NO frame. Original design, NOT Castlevania."
+  },
+  {
+    "_tier": "6 — Enemy thrall, NPC, VFX",
+    "path": "assets/concept/enemies/thrall_strike.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of a MADDENED PRISONER THRALL STRIKING / clawing forward, both gaunt clawed hands raked down and out, body lunging, mouth wide screaming, sunken crimson-glowing eyes blazing. Filthy torn rags, shaven scabbed head. Isolated subject centered on a flat plain background for easy cutout, no baked ground shadow, faces RIGHT, painterly pixel-HD, dynamic, upper-left lighting. Palette: void-black, storm-grey, royal-violet, crimson accents, pale dirty skin. NO text, NO UI, NO frame. Original design, NOT Castlevania."
+  },
+  {
+    "_tier": "6 — Enemy thrall, NPC, VFX",
+    "path": "assets/concept/enemies/thrall_death.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of a MADDENED PRISONER THRALL DYING: crumpling and falling backward, limbs going limp, a wisp of red mist rising, sunken eyes dimming from crimson to grey. Filthy torn rags, shaven scabbed head. Isolated subject centered on a flat plain background for easy cutout, no baked ground shadow, faces RIGHT, painterly pixel-HD, upper-left lighting. Palette: void-black, storm-grey, royal-violet, fading crimson, pale dirty skin. NO text, NO UI, NO frame. Original design, NOT Castlevania."
+  },
+  {
+    "_tier": "6 — Enemy thrall, NPC, VFX",
+    "path": "assets/concept/enemies/npc_prisoner_survivor.png",
+    "aspect": "1:1",
+    "prompt": "Side-view full-body sprite of a friendly NPC: a SURVIVING PRISONER, a frail trembling man in tattered 1897 prison clothes, sunken frightened but still-human eyes (NOT glowing), huddled and propped weakly against unseen cell bars, clutching a worn leather journal page to his chest, pale gaunt face, breath shaking. Pitiable, fragile, not a threat, still sane. Isolated subject centered on a flat plain background for easy cutout, no baked ground shadow, faces RIGHT, painterly pixel-HD, dramatic upper-left lighting. Palette: void-black and storm-grey, deep royal-violet shadow, dark crimson accents, pale skin. NO text, NO UI, NO frame. Original design, NOT Castlevania."
+  },
+  {
+    "_tier": "6 — Enemy thrall, NPC, VFX",
+    "path": "assets/concept/vfx/vfx_lightning_strobe.png",
+    "aspect": "16:9",
+    "prompt": "A 16:9 full-screen game VFX overlay texture: a single brilliant fork of violet-white LIGHTNING flashing across a near-black sky, bright jagged bolt with a soft violet bloom and faint crimson edge, the rest mostly dark and transparent so it can be layered over gameplay as a quick strobe flash. Pure dark with a violet-white electric flash, no other colors. Soft painterly glow. NO text, NO UI, NO frame, NO characters, NO logo. NOT photoreal."
+  },
+  {
+    "_tier": "6 — Enemy thrall, NPC, VFX",
+    "path": "assets/concept/vfx/vfx_vermin_swarm.png",
+    "aspect": "1:1",
+    "prompt": "A 2D game VFX sprite of a crawling VERMIN SWARM hazard: a dense low spreading carpet of insects, beetles, flies and small rats teeming together on the ground, foreshortened oval patch, dark chitinous bodies with faint crimson sheen and a few glinting red points, semi-transparent edges. Isolated on a flat plain background for easy cutout, no baked shadow. Painterly pixel-HD, void-black and dark crimson palette with violet tint. NO text, NO UI, NO frame, NO characters. NOT photoreal."
+  }
+]

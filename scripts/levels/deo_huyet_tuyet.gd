@@ -27,6 +27,8 @@ const CHECKPOINT_X := 2860.0    # respawn trước cổng
 
 const LEVEL_ID := "deo_huyet_tuyet"
 const BOSS_FLAG := "boss_pale_warg_defeated"
+const NEXT_LEVEL := "res://scenes/levels/tuong_thanh.tscn"   # Ải 3
+const NEXT_LEVEL_ID := "tuong_thanh"
 
 # Props môi trường tuyết của ải (đã cắt nền) — vẽ nguyên màu (Color.WHITE), KHÔNG tint.
 const TEX := {
@@ -694,7 +696,24 @@ func _on_boss_defeated() -> void:
 		flags["ai2_outro_seen"] = true
 		SaveManager.current["story_flags"] = flags
 		await get_tree().create_timer(2.0).timeout
-		_play_cutscene(["STAGE_CLEAR", "CUT_AI2_OUTRO_1", "CUT_AI2_OUTRO_2"])
+		var cs := preload("res://scenes/ui/cutscene.tscn").instantiate()
+		add_child(cs)
+		cs.play(["STAGE_CLEAR", "CUT_AI2_OUTRO_1", "CUT_AI2_OUTRO_2"])
+		await cs.finished
+		# Outro xong → fade đen → sang Ải 3 (giữ Huyết Nhiễm/Ichor/nhật ký/năng lực).
+		await _advance_to_next_level()
+
+## Chuyển sang ải kế: đặt level + reset vị trí (vào từ đầu màn mới), giữ runtime state.
+func _advance_to_next_level() -> void:
+	if _fade:
+		var tw := create_tween()
+		tw.tween_property(_fade, "color:a", 1.0, 0.6)
+		await tw.finished
+	SaveManager.current["current_level"] = NEXT_LEVEL_ID
+	SaveManager.current["player_position"] = {"x": 0.0, "y": 0.0}
+	SaveManager.current["last_sanctuary"] = ""
+	SaveManager.autosave()
+	get_tree().change_scene_to_file(NEXT_LEVEL)
 
 func _on_player_respawned() -> void:
 	if _boss_defeated_flag() or not is_instance_valid(_boss):

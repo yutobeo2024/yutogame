@@ -251,9 +251,94 @@ Hẻm núi hẹp ngập xương thú. **Cổng sương đỏ đóng sau lưng** 
 
 ---
 
-## 6 · Ải 3-6 — Vào lâu đài (sketch)
+## 6 · Ải 3 — "Tường Thành Lâu Đài" (Castle Ramparts)
 
-- **Ải 3 — Tường Thành Lâu Đài**: leo lên ramparts, đèn đuốc, gargoyle. Boss: **Renfield** — kẻ hầu điên, gọi côn trùng.
+> Ải thứ ba. Con quái trắng tan vào tuyết, con đèo mở ra — và **tòa lâu đài Dracula** dựng đứng trên đỉnh vách, đen kịt cắt vào trời bão. Lữ Hành vượt cây cầu đá gãy, đặt chân lên **tường thành** giữa cơn **giông sét tím**: mưa quất ngang, sấm rền trong đá, và những bóng đá trên thành lũy *không hẳn là tượng*. Đây là ải dạy người chơi **chiến đấu theo CHIỀU CAO và phòng kẻ phục kích từ trên**, đối lập với combat mặt-đất + bầy đàn của Ải 2 — đồng thời là lần đầu **dùng lại** hai năng lực mở khoá ở Ải 2 (Hóa Dơi / Móc Đu) như chìa khóa địa hình (chất Metroidvania vòng-lại).
+
+### 6.0 · Tương phản thiết kế với Ải 2
+
+| Trục | Ải 2 (Đèo/Rừng) | Ải 3 (Tường Thành) |
+|---|---|---|
+| Bảng màu | Trắng-xanh lạnh, đỏ huyết điểm nhấn | **Đen + tím thẫm hoàng tộc + đỏ huyết**, lửa đuốc hổ phách là điểm ấm hiếm |
+| Bố cục | Leo dốc tự nhiên, vực tuyết | **Tháp + thành lũy nhân tạo**: nhịp ngang trên tường xen leo tháp dọc |
+| Đe doạ | Bầy sói mặt đất, nhanh | **Phục kích từ TRÊN** (thạch quái đậu rồi bổ nhào) + **bầy sâu bọ** bò lan |
+| Tầm nhìn | Bão tuyết whiteout (trắng xoá) | **Giông tối + chớp tím**: tối đen giữa hai lằn chớp, mắt quái/đuốc là nguồn sáng |
+| Boss | To-nhanh, gọi quân (xử đám đông) | Gầy-điên, **không đánh trực diện mạnh** mà nguy hiểm qua *bầy triệu hồi* + thất thường |
+
+### 6.1 · Cơ chế mới (4 "hook")
+
+1. **Giông sét tím theo đợt (lightning strobe)** — chu kỳ ~14s: tối dần → **lằn chớp tím loé trắng màn** (0.1s) + sấm → tối lại. Giữa hai lằn chớp màn **tối hơn bình thường**; chỉ **mắt đỏ quái** + **đuốc tường** sáng → tầm nhìn thành cơ chế. Kèm **gió giật ngang** trên thành lũy hở (đẩy nhẹ player như blizzard Ải 2). Kỹ thuật: tái dùng khung `_build_blizzard`/`_update_blizzard` của Ải 2 nhưng lớp overlay loé NHANH (xung tím-trắng) thay vì trắng-dâng-chậm.
+2. **Thạch quái phục kích (gargoyle perch-and-dive)** — tượng đá đậu trên lan can/đỉnh trụ, **bất động như tượng** cho tới khi player vào tầm → *nứt đá* (telegraph ~1s) → **bổ nhào**. Dạy người chơi **nhìn lên**. Tái dùng `bat.gd` (bay-bổ-nhào) + art thạch quái, thêm trạng thái "đậu" tĩnh ban đầu.
+3. **Bầy sâu bọ của Renfield (vermin swarm hazard)** — vài "ổ" rỉ ra **thảm sâu bọ/chuột** bò lan trên sàn, gây sát thương rỉ (chip) khi đứng trong; **dập tắt được** bằng đứng trong **quầng sáng đuốc** hoặc phá ổ. Gieo mầm cho cơ chế boss (Renfield điều khiển bầy). Kỹ thuật: vùng `Area2D` + hại theo thời gian, tắt khi trùng quầng đuốc.
+4. **Leo tháp bằng năng lực Ải 2 (gating vòng-lại)** — **không** mở năng lực mới; thay vào đó **bắt buộc dùng** Hóa Dơi (băng khe gió ngang giữa hai tháp) và Móc Đu (kéo lên mấu đá/xà gỗ của tháp chuông). Nếu save chưa có cờ `ability_*` (vào thẳng bằng F6) → relic dự phòng đặt đầu ải. Củng cố cảm giác "năng lực cũ mở đường mới".
+
+### 6.2 · Cảnh 1 — Cổng Thành (Gatehouse) · `ZONE_GATEHOUSE`
+
+Nối thẳng outro Ải 2. Cầu đá gãy bắc qua vực, **cổng thành (gatehouse)** sừng sững: cầu treo mục, lưới sắt (portcullis) rỉ kéo lên nửa chừng, hai bệ tượng hai bên.
+
+- **Dạy quái mới**: đúng **1 Thạch Quái đơn lẻ** đậu trên cổng (như sói-intro Ải 2 — không hồi sinh) → dạy đọc telegraph *nứt-đá → bổ nhào* và né/đỡ.
+- **Kể chuyện môi trường**: vết cào dài trên cánh cổng, một bộ giáp lính gác đổ gục rỗng không.
+- **Nhật ký #7 — `JOURNAL_WALL_1` "Lính Gác Cuối Cùng"**: ở chân tường (lối chính).
+
+*Nhịp*: ngưỡng cửa — bỏ lại tuyết, bước vào đá và bóng tối nhân tạo; tiếng sấm đầu tiên.
+
+### 6.3 · Cảnh 2 — Thành Lũy Trong Giông (The Ramparts) · `ZONE_RAMPARTS`
+
+Phần **chính** của ải: chạy ngang trên **tường thành hở gió**, xen các đoạn **leo tháp** dọc. Giông sét tím bật ở đây (hook #1); gió giật trên đoạn lan can vỡ.
+
+- **Thạch quái phục kích** (hook #2) tại 2–3 trụ; **ổ sâu bọ đầu tiên** (hook #3) ở một góc khuất đuốc.
+- **Sanctuary #3** (`sanctuary.tscn`, id `sanctuary_rampart`): một **hốc nguyện đường** nép trong tường — lưu/hồi/thanh tẩy/nâng cấp; ngọn nến đỏ-vàng là điểm ấm duy nhất.
+- **Hai gate địa hình** (hook #4): **khe gió ngang** giữa hai tháp → **Hóa Dơi** lượn qua (lối chính); **vách tháp dựng** có xà gỗ → **Móc Đu** kéo lên **alcove thưởng** (nhật ký #8). Lối chính vẫn đi tiếp được nếu bỏ alcove.
+- **Nhật ký #8 — `JOURNAL_WALL_2` "Kẻ Ăn Ruồi"** trên alcove (sau gate Móc Đu): lời đồn về kẻ hầu điên dưới ngục.
+
+*Nhịp*: căng nhất ải — vừa chạy né bổ nhào từ trên, vừa đọc chớp, vừa tránh bầy bọ.
+
+### 6.4 · Cảnh 3 — Ngục Tối (The Cells) · `ZONE_CELLS`
+
+Nhịp **lặng kể chuyện** (đối ứng Trại Massacre Ải 2, nhưng là *điên loạn người sống* thay vì xác chết). Tụt xuống khỏi giông, vào dãy **ngục đá** dưới chân tháp — đây là lãnh địa của Renfield.
+
+- Tường khắc đầy nét cào nguệch ngoạc, **lọ thủy tinh nuôi ruồi/nhện**, rơm bẩn, vài tù nhân đã hóa-không-còn-là-người gục trong song sắt. **Ít/không quái thường** — để player *đọc hiện trường*.
+- **NPC: Tù Nhân Sống Sót** (co rúm trong xà lim mở) — **điểm phân nhánh ending bí mật**, khóa theo Huyết Nhiễm:
+  - Huyết Nhiễm **thấp** → tin tưởng, **trao trang nhật ký của Bác sĩ Seward** (`JOURNAL_SEWARD` — bằng chứng công khai Stoker về Renfield & "Chủ Nhân đang tới"), thì thào về tháp chuông. Tha = đếm vào điều kiện *không-giết-NPC* (ending Huyết Mạch Đứt Đoạn).
+  - Huyết Nhiễm **cao** → khiếp sợ mắt đỏ, lắp bắp rồi tắt thở vì sợ; player có thể giết sớm (tăng Huyết Nhiễm mạnh) hoặc kiềm chế. **Dù chết kiểu nào, trang Seward vẫn rơi để nhặt** (đồng nhất triết lý §5.4) — giết chỉ mất điều kiện không-giết-NPC, không mất bằng chứng.
+
+*Nhịp*: rợn người, "ai đã sống ở đây — và họ đã thành gì".
+
+### 6.5 · Cảnh 4 — Tháp Chuông / Tổ Renfield (The Belfry) · `ZONE_BELFRY` · Boss
+
+Đỉnh tháp chuông, chuông đồng nứt phủ mạng nhện và sâu bọ. **Cổng sương đỏ đóng sau lưng** (tái dùng `_build_boss_gate` + `_boss_intro_cinematic`). Giữa sàn, **một đống giẻ rách khẽ rung** — rồi ngẩng lên, cười.
+
+#### Boss: **RENFIELD** (kẻ hầu điên — *zoophagous*, kẻ-ăn-sinh-mạng)
+
+> Nhân vật công khai trong tiểu thuyết Stoker: tù nhân của Bác sĩ Seward, ăn ruồi → nhện → chim để "thu nạp sinh lực", tôn thờ "Chủ Nhân". Ở đây hắn đã uống/ăn **bầy sâu bọ nhiễm Huyết**, trở thành **vật-chủ-tổ-ong** sưng phù: da lúc nhúc, miệng đầy cánh côn trùng, mắt long lanh điên dại nhưng *vui sướng*. **Không** to-khỏe như Kẻ Nhiễm Đầu Tiên — nguy hiểm ở **bầy triệu hồi** và sự thất thường.
+
+- **Cinematic thức tỉnh**: đống giẻ → Renfield bò dậy lắp bắp "Chủ Nhân… Chủ Nhân đang tới" → dang tay, bầy bọ ùa lên từ sàn → vào trận.
+- **Pha 1**: *phun đám bọ* (đạn-mây bay chậm, né được), *gọi 1–2 Thạch Quái* đậu sẵn bổ xuống, *lao cắn* thất thường. Telegraph rõ. **Đỡ đòn hoàn hảo** phá đòn lao (nhắc lại bài "kỹ thuật con người").
+- **Pha 2 (≤50% máu)**: gào "Chủ Nhân ban thưởng!" → thân **nứt phình thành tổ**: **thảm sâu bọ phủ sàn liên tục** (hook #3 đỉnh điểm — phải đứng quầng đuốc/di chuyển liên tục) + **chớp sét dày hơn** + **triệu hồi 2 Thạch Quái** một lần. Ba hook (chớp + bầy bọ + phục kích trên cao) hội tụ.
+- Hạ xong: gục, bầy bọ tan thành **sương đỏ**; cổng mở; lộ cầu thang **xuống hầm mộ / nội điện** (Ải 4).
+
+**Outro**: *"Tiếng cười điên tắt lịm, bầy bọ rã thành máu đỏ thấm xuống đá. Trong tay Lữ Hành là trang nhật ký của Seward — 'Chủ Nhân' không còn là lời mê sảng. Dưới chân tháp, hầm mộ lâu đài há miệng chờ, và đâu đó trong bóng tối, ba Cô Dâu đang thức giấc."*
+
+### 6.6 · Quái & nhật ký
+
+- **Thạch Quái** *(mới)* — kế thừa `bat.gd` (bay/bổ-nhào/chết) + trạng thái **"đậu" tĩnh** ban đầu; art tượng đá hoàng tộc tím-xám, mắt đỏ.
+- **Cuồng Đồ Ngục Tối** *(reskin `villager.gd`)* — kẻ-hầu hóa điên đi lảo đảo (windup→strike→recover), tái dùng gần nguyên khung Ải 1, đổi sprite tù nhân rách rưới. Rẻ công — đặt thưa ở Cảnh 2–3.
+- **Nhật ký #7–9** (đặt như các ải trước):
+  - `JOURNAL_WALL_1` — *"Lính Gác Cuối Cùng"*: người lính cuối bỏ vọng gác khi tường thành "bắt đầu thở".
+  - `JOURNAL_WALL_2` — *"Kẻ Ăn Ruồi"*: lời đồn về tù nhân dưới ngục nuốt sống sinh vật.
+  - `JOURNAL_SEWARD` — *Trích nhật ký Bác sĩ Seward*: chẩn đoán Renfield & câu "the Master is at hand" (do NPC Cảnh 3 trao, không nhặt ngoài map).
+
+### 6.7 · Quyết định đã chốt ✅
+
+- **Bảng màu**: **đen + tím thẫm hoàng tộc + đỏ huyết**, đuốc hổ phách là điểm ấm hiếm (chốt từ phiên 2026-05-31).
+- **Hook #4**: **KHÔNG** mở năng lực mới — *tái dùng* Hóa Dơi + Móc Đu của Ải 2 làm chìa khóa địa hình (relic dự phòng đầu ải cho ai vào thẳng).
+- **Boss Renfield**: nguy hiểm qua **bầy triệu hồi + thất thường**, không phải bruiser; tái dùng khung `first_tainted.gd` (cùng bộ pose key: dormant/rise/idle/walk/windup/roar/lunge/slam/pound/enrage/death).
+- **Trạng thái mới**: **không** thêm debuff đóng băng/độc lâu dài — bầy bọ chỉ gây chip khi đứng trong, để dành cơ chế nặng hơn cho Ải 4+.
+
+---
+
+## 6b · Ải 4-6 — Sâu trong lâu đài (sketch)
+
 - **Ải 4 — Hầm Mộ & Nội Điện**: catacomb, đèn nến. Boss: **Cô Dâu Thứ Nhất** — ma cà rồng nữ aristocratic, lơ lửng.
 - **Ải 5 — Thánh Đường Ba Cô Dâu**: tag-team boss đôi (Cô Dâu Thứ Hai & Thứ Ba). Lữ Hành gặp **Mina Harker** (NPC) bị nhốt, một số NPC khác đang chờ định mệnh.
 - **Ải 6 — Vực Huyết / Ngai Phòng**: gặp **Dracula**. Boss cuối **3 pha**:
@@ -298,8 +383,9 @@ Lữ Hành ăn trọn Huyết Nhiễm để hạ Dracula bằng chính sức c�
 - **Prompt art**: [CRIMSON_VEIL_Art_Prompts.docx](CRIMSON_VEIL_Art_Prompts.docx)
 - **Nhật ký nội dung**: localization keys `JOURNAL_LANG_1/2/3_TITLE/BODY` (Ải 1) trong [localization/strings.csv](../localization/strings.csv)
 - **Cutscene Ải 1**: localization keys `CUT_AI1_INTRO_1..3`, `CUT_AI1_OUTRO_1..2`
-- **Key dự kiến Ải 2** *(chưa thêm vào CSV)*: zone `ZONE_TREELINE / ZONE_PASS / ZONE_CAMP / ZONE_DEN`; cutscene `CUT_AI2_INTRO_1..3`, `CUT_AI2_OUTRO_1..2`; nhật ký `JOURNAL_PASS_1/2_TITLE/BODY`, `JOURNAL_HARKER_TITLE/BODY`; boss `BOSS_PALE_WARG`; NPC `NPC_SURVIVOR_*` (nhánh theo Huyết Nhiễm)
+- **Key Ải 2** *(đã thêm vào CSV)*: zone `ZONE_TREELINE / ZONE_PASS / ZONE_CAMP / ZONE_DEN`; cutscene `CUT_AI2_INTRO_1..3`, `CUT_AI2_OUTRO_1..2`; nhật ký `JOURNAL_PASS_1/2_TITLE/BODY`, `JOURNAL_HARKER_TITLE/BODY`; boss `BOSS_PALE_WARG`; NPC `NPC_SURVIVOR_*` (nhánh theo Huyết Nhiễm)
+- **Key dự kiến Ải 3** *(thêm khi dựng)*: zone `ZONE_GATEHOUSE / ZONE_RAMPARTS / ZONE_CELLS / ZONE_BELFRY`; cutscene `CUT_AI3_INTRO_1..3`, `CUT_AI3_OUTRO_1..2`; nhật ký `JOURNAL_WALL_1/2_TITLE/BODY`, `JOURNAL_SEWARD_TITLE/BODY`; boss `BOSS_RENFIELD`; NPC `NPC_PRISONER_*` (nhánh theo Huyết Nhiễm); skill nhắc lại `SKILL_UNLOCK_BAT/GRAPPLE`; cờ boss `boss_renfield_defeated`
 
 ---
 
-*Cập nhật theo từng ải. Cốt truyện chính (Ải 1) đã chốt & dựng; **Ải 2 "Đèo Huyết Tuyết" đã có thiết kế chi tiết (§5)** — chờ chốt 3 quyết định ở §5.7 trước khi vào sản xuất. Ải 3–6 còn là sketch (§6).*
+*Cập nhật theo từng ải. Cốt truyện chính (Ải 1) đã chốt & dựng; **Ải 2 "Đèo Huyết Tuyết" (§5) đã sản xuất & dựng xong**; **Ải 3 "Tường Thành Lâu Đài" (§6) đã có thiết kế chi tiết** — đang vào sản xuất. Ải 4–6 còn là sketch (§6b).*

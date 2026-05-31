@@ -1,0 +1,147 @@
+{
+	"poses": {
+		"dormant": {
+			"fps": 2.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/bosses/renfield/dormant_0.png",
+					"ax": 431.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 862.0
+				}
+			]
+		},
+		"rise": {
+			"fps": 3.5,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/bosses/renfield/rise_0.png",
+					"ax": 300.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 600.0
+				}
+			]
+		},
+		"idle": {
+			"fps": 3.0,
+			"loop": true,
+			"frames": [
+				{
+					"file": "res://assets/sprites/bosses/renfield/idle_0.png",
+					"ax": 154.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 309.0
+				}
+			]
+		},
+		"walk": {
+			"fps": 7.0,
+			"loop": true,
+			"frames": [
+				{
+					"file": "res://assets/sprites/bosses/renfield/walk_0.png",
+					"ax": 237.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 475.0
+				}
+			]
+		},
+		"windup": {
+			"fps": 1.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/bosses/renfield/windup_0.png",
+					"ax": 204.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 408.0
+				}
+			]
+		},
+		"roar": {
+			"fps": 4.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/bosses/renfield/roar_0.png",
+					"ax": 170.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 340.0
+				}
+			]
+		},
+		"lunge": {
+			"fps": 10.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/bosses/renfield/lunge_0.png",
+					"ax": 329.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 658.0
+				}
+			]
+		},
+		"slam": {
+			"fps": 12.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/bosses/renfield/slam_0.png",
+					"ax": 300.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 600.0
+				}
+			]
+		},
+		"pound": {
+			"fps": 10.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/bosses/renfield/pound_0.png",
+					"ax": 502.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 1005.0
+				}
+			]
+		},
+		"enrage": {
+			"fps": 4.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/bosses/renfield/enrage_0.png",
+					"ax": 247.0,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 494.0
+				}
+			]
+		},
+		"death": {
+			"fps": 6.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/bosses/renfield/death_0.png",
+					"ax": 304.5,
+					"ay": 600.0,
+					"h": 600.0,
+					"w": 609.0
+				}
+			]
+		}
+	}
+}

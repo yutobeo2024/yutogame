@@ -1,0 +1,56 @@
+{
+	"poses": {
+		"perch": {
+			"fps": 2.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/enemies/gargoyle/perch_0.png",
+					"ax": 252.5,
+					"ay": 300.0,
+					"h": 600.0,
+					"w": 505.0
+				}
+			]
+		},
+		"fly": {
+			"fps": 12.0,
+			"loop": true,
+			"frames": [
+				{
+					"file": "res://assets/sprites/enemies/gargoyle/fly_0.png",
+					"ax": 275.0,
+					"ay": 300.0,
+					"h": 600.0,
+					"w": 550.0
+				}
+			]
+		},
+		"swoop": {
+			"fps": 10.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/enemies/gargoyle/swoop_0.png",
+					"ax": 300.0,
+					"ay": 300.0,
+					"h": 600.0,
+					"w": 600.0
+				}
+			]
+		},
+		"death": {
+			"fps": 6.0,
+			"loop": false,
+			"frames": [
+				{
+					"file": "res://assets/sprites/enemies/gargoyle/death_0.png",
+					"ax": 283.5,
+					"ay": 300.0,
+					"h": 600.0,
+					"w": 567.0
+				}
+			]
+		}
+	}
+}
